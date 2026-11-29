@@ -1,64 +1,17 @@
-# Threat Intel Field Brief: Saturday 28 November 2026
+# Threat Intel Field Brief: Sunday 29 November 2026
 
-_TLP:CLEAR · generated 14:19 UK time · last 36 hours_
+_TLP:CLEAR · generated 14:22 UK time · last 36 hours_
 
 ## Your morning in 30 seconds
 
-- Read first: Brit Ltd / Brit Insurance (britinsurance.com) listed by incransom ransomware (priority 70).
+- Read first: CVE-2026-133968: Project MONAI MONAI Label Path Traversal Vulnerability (priority 48).
 - 18 vulnerabilities added to CISA KEV this week. Check clients run none of them.
-- 1 UK organisations named on ransomware leak sites (sectors: Financial Services).
-- 4 stories with strong UK relevance.
 - 1 botnet C2 servers tracked on UK networks. Block and hunt for them.
 
 ## Top 8 for your UK clients
 
-### 1. [Brit Ltd / Brit Insurance (britinsurance.com) listed by incransom ransomware](https://www.ransomware.live/id/QnJpdCBMdGQgLyBCcml0IEluc3VyYW5jZSAoYnJpdGluc3VyYW5jZS5jb20pQGluY3JhbnNvbQ==)
-**Priority 70** · ransomware.live · UK relevant · _Ransomware, Finance, Financial Services_
-
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
-
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
-
-**Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
-
-### 2. [CVE-2026-133469: Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-133469)
-**Priority 41** · CISA KEV · KEV · EPSS 32% · _Exploited vuln_
-
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
-
-**Do this:** On CISA KEV (US federal patch deadline 2026-11-28): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
-
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
-
-### 3. [Young British men lose £11bn in the ‘Moneysphere’](https://www.computerweekly.com/news/366655520/Young-British-men-lose-11bn-in-the-Moneysphere)
-**Priority 40** · Computer Weekly Security · UK relevant · _Fraud / Scam_
-
-**In plain English:** Tricks aimed at stealing money, often by pretending to be a trusted brand or person.
-
-**Do this:** Watch for lookalike domains of client brands (typosquats). UK victims report to Action Fraud (England, Wales, NI) or Police Scotland.
-
-**Enrich next:** Add a TLP label and an Admiralty rating (source reliability + credibility) before sharing
-
-### 4. [CVE-2026-120705: OSGeo GeoServer XML Injection Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-120705)
-**Priority 40** · CISA KEV · KEV · _Exploited vuln_
-
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
-
-**Do this:** On CISA KEV (US federal patch deadline 2026-11-30): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
-
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
-
-### 5. [CVE-2026-136716: Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-136716)
-**Priority 40** · CISA KEV · KEV · EPSS 1% · _Exploited vuln_
-
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
-
-**Do this:** On CISA KEV (US federal patch deadline 2026-11-30): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
-
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
-
-### 6. [CVE-2026-133968: Project MONAI MONAI Label Path Traversal Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-133968)
-**Priority 40** · CISA KEV · KEV · EPSS 27% · _Exploited vuln_
+### 1. [CVE-2026-133968: Project MONAI MONAI Label Path Traversal Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-133968)
+**Priority 48** · CISA KEV · KEV · EPSS 63% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
@@ -66,8 +19,17 @@ _TLP:CLEAR · generated 14:19 UK time · last 36 hours_
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 7. [CVE-2026-132165: Drupal Core Remote Code Execution Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-132165)
-**Priority 37** · CISA KEV · KEV · EPSS 8% · _Exploited vuln_
+### 2. [CVE-2026-133469: Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-133469)
+**Priority 42** · CISA KEV · KEV · EPSS 33% · _Exploited vuln_
+
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+
+**Do this:** On CISA KEV (US federal patch deadline 2026-11-28): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+
+### 3. [CVE-2026-132165: Drupal Core Remote Code Execution Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-132165)
+**Priority 38** · CISA KEV · KEV · EPSS 14% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
@@ -75,12 +37,48 @@ _TLP:CLEAR · generated 14:19 UK time · last 36 hours_
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 8. [CVE-2025-41450: Danfoss AK-SM 800A Series Improper Authentication Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2025-41450)
-**Priority 36** · CISA KEV · KEV · EPSS 4% · _Exploited vuln_
+### 4. [CVE-2026-136716: Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-136716)
+**Priority 36** · CISA KEV · KEV · EPSS 5% · _Exploited vuln_
+
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+
+**Do this:** On CISA KEV (US federal patch deadline 2026-11-30): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+
+### 5. [CVE-2025-41450: Danfoss AK-SM 800A Series Improper Authentication Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2025-41450)
+**Priority 36** · CISA KEV · KEV · EPSS 5% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
 **Do this:** On CISA KEV (US federal patch deadline 2026-12-09): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+
+### 6. [CVE-2023-25915: Danfoss AK-SM 800A Series Improper Input Validation Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2023-25915)
+**Priority 36** · CISA KEV · KEV · EPSS 3% · _Exploited vuln_
+
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+
+**Do this:** On CISA KEV (US federal patch deadline 2026-11-28): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+
+### 7. [CVE-2026-133323: Mitel MiCollab OS Command Injection Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-133323)
+**Priority 36** · CISA KEV · KEV · EPSS 7% · _Exploited vuln_
+
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+
+**Do this:** On CISA KEV (US federal patch deadline 2026-11-28): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+
+### 8. [CVE-2026-131914: Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-131914)
+**Priority 36** · CISA KEV · KEV · EPSS 4% · _Exploited vuln_
+
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+
+**Do this:** On CISA KEV (US federal patch deadline 2026-11-27): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
@@ -108,36 +106,36 @@ _TLP:CLEAR · generated 14:19 UK time · last 36 hours_
 
 ## Daily knowledge pack
 
-### Lesson 332: The Pyramid of Pain
+### Lesson 333: CVSS vs EPSS vs KEV
 
-David Bianco's Pyramid of Pain ranks indicators by how much it hurts the attacker when you block them. Bottom to top: hash values (trivial to change), IP addresses (easy), domain names (simple), network and host artefacts (annoying), tools (challenging), TTPs: tactics, techniques and procedures (tough).
+CVSS (0-10) says how bad a bug could be if exploited. EPSS (0-1, from FIRST.org) estimates the chance it will be exploited in the next 30 days. KEV (CISA's Known Exploited Vulnerabilities list) says it is already being exploited. Severity, likelihood, reality.
 
-> **Think of it like this:** Blocking a hash is like confiscating a burglar's gloves. Blocking a TTP is like making every window in the street burglar-proof.
+> **Think of it like this:** CVSS is how deep the river is. EPSS is the chance it floods this month. KEV is: it is flooding now.
 
-**UK angle:** Many UK SMEs only receive IP and hash blocklists. Enrichment that climbs the pyramid (which tool, which technique) gives them protection that lasts longer than a day.
+**UK angle:** Cyber Essentials requires critical and high-risk updates to be applied within 14 days. Using KEV and EPSS helps clients decide which of those to do on day one rather than day fourteen.
 
-**Enrichment tip:** For every hash or IP you share, try to add the tool name and the ATT&CK technique. That moves your intel up the pyramid.
+**Enrichment tip:** Never send a CVE to a client with only a CVSS score. Always add EPSS percentile and KEV status, plus whether they run the product.
 
-**Try it today:** Take one malware story from the brief and write down: one hash, one domain, one tool name, one technique. Label each with its pyramid level.
+**Try it today:** Look at the vulnerability table in today's brief. Find the CVE with the highest EPSS. Is it on KEV? What product is it?
 
-**Quiz:** Which is harder for an attacker to change: an IP address or a technique (TTP)?  
-_Answer:_ A technique. TTPs sit at the top of the pyramid because changing them means changing how the attacker works.
+**Quiz:** Which of the three tells you a vulnerability is already being used in real attacks?  
+_Answer:_ KEV. CVSS is severity and EPSS is predicted likelihood.
 
-**Word of the day: EDR** · Endpoint Detection and Response. Security software on laptops and servers that watches for attacker behaviour.
+**Word of the day: Enrichment** · Adding context to raw data (owner, location, reputation, history) so people can decide what to do.
 
 ### Review (spaced repetition)
 
-- **What is data enrichment?** (1d ago): In one sentence, what is the goal of enrichment? _Answer: To add enough context to a raw indicator that someone can make a decision with it._
-- **Building a UK relevance score** (3d ago): Why should a relevance score be explainable? _Answer: So analysts and clients can trust it, challenge it and tune it._
-- **Typosquatting and brand monitoring** (7d ago): Why does an MX record on a lookalike domain matter? _Answer: It means the domain can handle email, so it can be used for phishing or invoice fraud._
+- **The Pyramid of Pain** (1d ago): Which is harder for an attacker to change: an IP address or a technique (TTP)? _Answer: A technique. TTPs sit at the top of the pyramid because changing them means changing how the attacker works._
+- **Critical national infrastructure and NIS** (3d ago): What is the NCSC framework used to assess many NIS-regulated organisations? _Answer: The Cyber Assessment Framework (CAF)._
+- **Writing for clients: BLUF** (7d ago): What does BLUF stand for? _Answer: Bottom Line Up Front._
 
-### Enrichment drill: Brit Ltd / Brit Insurance (britinsurance.com) listed by incransom ransomware
+### Enrichment drill: CVE-2026-133968: Project MONAI MONAI Label Path Traversal Vulnerability
 
-1. Search Companies House for 'Brit Ltd / Brit Insurance (britinsurance.com)'. Note its SIC code, size and registered region.
-2. Look up incransom on ransomware.live. How many UK victims has it listed this year?
-3. Search 'incransom initial access' to find how they usually break in (ATT&CK tactic TA0001).
-4. Which of your clients share this sector or region? Write a two-line BLUF heads-up for them.
-5. Grade your sources with the Admiralty Code, for example C3 for a leak-site claim.
+1. Open nvd.nist.gov/vuln/detail/CVE-2026-133968. Note the CVSS score and affected product.
+2. Check CVE-2026-133968 on the CISA KEV list and its EPSS score at first.org/epss. Severity vs likelihood vs reality?
+3. Find the vendor's own advisory. Is there a patch or only a workaround?
+4. Search Shodan or Censys for the product with country:GB. How exposed is the UK?
+5. Write a BLUF: which clients, what action, by when (Cyber Essentials allows 14 days, KEV says sooner).
 
 ---
 Sources healthy: 14/17 (failed: ICO enforcement (UK regulator), URLhaus, ThreatFox)
