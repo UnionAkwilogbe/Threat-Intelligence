@@ -1,23 +1,25 @@
-# Threat Intel Field Brief: Sunday 29 November 2026
+# Threat Intel Field Brief: Monday 30 November 2026
 
-_TLP:CLEAR · generated 14:22 UK time · last 36 hours_
+_TLP:CLEAR · generated 17:05 UK time · last 72 hours_
 
 ## Your morning in 30 seconds
 
-- Read first: CVE-2026-133968: Project MONAI MONAI Label Path Traversal Vulnerability (priority 48).
-- 18 vulnerabilities added to CISA KEV this week. Check clients run none of them.
+- Read first: GMG Group listed by rhysida ransomware (priority 61).
+- 16 vulnerabilities added to CISA KEV this week. Check clients run none of them.
+- 1 UK organisations named on ransomware leak sites (sectors: Other).
+- 2 stories with strong UK relevance.
 - 1 botnet C2 servers tracked on UK networks. Block and hunt for them.
 
 ## Top 8 for your UK clients
 
-### 1. [CVE-2026-133968: Project MONAI MONAI Label Path Traversal Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-133968)
-**Priority 48** · CISA KEV · KEV · EPSS 63% · _Exploited vuln_
+### 1. [GMG Group listed by rhysida ransomware](https://www.ransomware.live/id/R01HIEdyb3VwQHJoeXNpZGE=)
+**Priority 61** · ransomware.live · UK relevant · _Ransomware, Health / NHS, Energy / Utilities_
 
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
-**Do this:** On CISA KEV (US federal patch deadline 2026-11-26): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
 
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
 ### 2. [CVE-2026-133469: Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-133469)
 **Priority 42** · CISA KEV · KEV · EPSS 33% · _Exploited vuln_
@@ -28,7 +30,16 @@ _TLP:CLEAR · generated 14:22 UK time · last 36 hours_
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 3. [CVE-2026-132165: Drupal Core Remote Code Execution Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-132165)
+### 3. [Ofcom slaps porn providers with £875K in fines for skipping age checks](https://www.theregister.com/security/2026/11/30/ofcom-slaps-porn-providers-with-875k-in-fines-for-skipping-age-checks/5313325)
+**Priority 39** · The Register Security · UK relevant
+
+**In plain English:** General security news worth knowing.
+
+**Do this:** Skim it and note whether any client uses the vendor or product mentioned.
+
+**Enrich next:** Add a TLP label and an Admiralty rating (source reliability + credibility) before sharing
+
+### 4. [CVE-2026-132165: Drupal Core Remote Code Execution Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-132165)
 **Priority 38** · CISA KEV · KEV · EPSS 14% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
@@ -37,48 +48,39 @@ _TLP:CLEAR · generated 14:22 UK time · last 36 hours_
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 4. [CVE-2026-136716: Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-136716)
-**Priority 36** · CISA KEV · KEV · EPSS 5% · _Exploited vuln_
+### 5. [Ordinary Telegram Job Ads Tied to Iran-Branded Recruitment Network](https://www.infosecurity-magazine.com/news/telegram-job-ads-iran-recruitment/)
+**Priority 37** · Infosecurity Magazine · _Nation-state / APT_
 
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+**In plain English:** Government-backed hackers, usually after secrets, access, or disruption rather than quick cash.
 
-**Do this:** On CISA KEV (US federal patch deadline 2026-11-30): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+**Do this:** Map the reported techniques to MITRE ATT&CK and check client detections cover them. Check if the NCSC has issued a joint advisory with indicators to hunt for.
 
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+**Enrich next:** Add a TLP label and an Admiralty rating (source reliability + credibility) before sharing
 
-### 5. [CVE-2025-41450: Danfoss AK-SM 800A Series Improper Authentication Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2025-41450)
-**Priority 36** · CISA KEV · KEV · EPSS 5% · _Exploited vuln_
+### 6. [Russian Post hacking defendant ordered to undergo psychiatric treatment](https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391)
+**Priority 37** · The Register Security · _Nation-state / APT_
 
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+**In plain English:** Government-backed hackers, usually after secrets, access, or disruption rather than quick cash.
 
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-09): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+**Do this:** Map the reported techniques to MITRE ATT&CK and check client detections cover them. Check if the NCSC has issued a joint advisory with indicators to hunt for.
 
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+**Enrich next:** Add a TLP label and an Admiralty rating (source reliability + credibility) before sharing
 
-### 6. [CVE-2023-25915: Danfoss AK-SM 800A Series Improper Input Validation Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2023-25915)
-**Priority 36** · CISA KEV · KEV · EPSS 3% · _Exploited vuln_
+### 7. [New Balance Japan Discloses Cyber Incident Affecting Online Store Customers](https://www.infosecurity-magazine.com/news/new-balance-japan-breach/)
+**Priority 37** · Infosecurity Magazine · _Data breach, Supply chain_
+
+**In plain English:** Private data got out. Stolen data is later reused for scams and account takeover.
+
+**Do this:** Check if client staff email domains appear in the leak (Have I Been Pwned domain search). Note the UK GDPR angle: serious breaches must be reported to the ICO within 72 hours.
+
+**Enrich next:** Add a TLP label and an Admiralty rating (source reliability + credibility) before sharing
+
+### 8. [CVE-2026-133323: Mitel MiCollab OS Command Injection Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-133323)
+**Priority 37** · CISA KEV · KEV · EPSS 12% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
 **Do this:** On CISA KEV (US federal patch deadline 2026-11-28): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
-
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
-
-### 7. [CVE-2026-133323: Mitel MiCollab OS Command Injection Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-133323)
-**Priority 36** · CISA KEV · KEV · EPSS 7% · _Exploited vuln_
-
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
-
-**Do this:** On CISA KEV (US federal patch deadline 2026-11-28): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
-
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
-
-### 8. [CVE-2026-131914: Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-131914)
-**Priority 36** · CISA KEV · KEV · EPSS 4% · _Exploited vuln_
-
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
-
-**Do this:** On CISA KEV (US federal patch deadline 2026-11-27): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
@@ -106,36 +108,36 @@ _TLP:CLEAR · generated 14:22 UK time · last 36 hours_
 
 ## Daily knowledge pack
 
-### Lesson 333: CVSS vs EPSS vs KEV
+### Lesson 334: The NCSC and what it gives you for free
 
-CVSS (0-10) says how bad a bug could be if exploited. EPSS (0-1, from FIRST.org) estimates the chance it will be exploited in the next 30 days. KEV (CISA's Known Exploited Vulnerabilities list) says it is already being exploited. Severity, likelihood, reality.
+The National Cyber Security Centre (NCSC) is the UK's technical authority for cyber security and part of GCHQ. It publishes advisories, joint alerts with Five Eyes partners, guidance, and runs free services for UK organisations.
 
-> **Think of it like this:** CVSS is how deep the river is. EPSS is the chance it floods this month. KEV is: it is flooding now.
+> **Think of it like this:** Think of it as the Met Office for cyber: it forecasts, warns, and publishes guidance, but you still have to bring your own umbrella.
 
-**UK angle:** Cyber Essentials requires critical and high-risk updates to be applied within 14 days. Using KEV and EPSS helps clients decide which of those to do on day one rather than day fourteen.
+**UK angle:** Free NCSC services worth knowing: Early Warning (alerts you about malicious activity linked to your IPs and domains), Active Cyber Defence tools, Exercise in a Box, and the Suspicious Email Reporting Service.
 
-**Enrichment tip:** Never send a CVE to a client with only a CVSS score. Always add EPSS percentile and KEV status, plus whether they run the product.
+**Enrichment tip:** When a story mentions a threat, check whether the NCSC has a matching advisory. An NCSC citation is a strong credibility boost for UK clients.
 
-**Try it today:** Look at the vulnerability table in today's brief. Find the CVE with the highest EPSS. Is it on KEV? What product is it?
+**Try it today:** Visit ncsc.gov.uk and find the Early Warning service page. Note which of your clients could sign up.
 
-**Quiz:** Which of the three tells you a vulnerability is already being used in real attacks?  
-_Answer:_ KEV. CVSS is severity and EPSS is predicted likelihood.
+**Quiz:** Which UK intelligence agency is the NCSC part of?  
+_Answer:_ GCHQ.
 
-**Word of the day: Enrichment** · Adding context to raw data (owner, location, reputation, history) so people can decide what to do.
+**Word of the day: EPSS** · Exploit Prediction Scoring System. The estimated chance (0-1) a CVE is exploited in the next 30 days.
 
 ### Review (spaced repetition)
 
-- **The Pyramid of Pain** (1d ago): Which is harder for an attacker to change: an IP address or a technique (TTP)? _Answer: A technique. TTPs sit at the top of the pyramid because changing them means changing how the attacker works._
-- **Critical national infrastructure and NIS** (3d ago): What is the NCSC framework used to assess many NIS-regulated organisations? _Answer: The Cyber Assessment Framework (CAF)._
-- **Writing for clients: BLUF** (7d ago): What does BLUF stand for? _Answer: Bottom Line Up Front._
+- **CVSS vs EPSS vs KEV** (1d ago): Which of the three tells you a vulnerability is already being used in real attacks? _Answer: KEV. CVSS is severity and EPSS is predicted likelihood._
+- **What is data enrichment?** (3d ago): In one sentence, what is the goal of enrichment? _Answer: To add enough context to a raw indicator that someone can make a decision with it._
+- **Strategic, operational, tactical, technical** (7d ago): Which level of intel is a list of malicious IPs? _Answer: Technical._
 
-### Enrichment drill: CVE-2026-133968: Project MONAI MONAI Label Path Traversal Vulnerability
+### Enrichment drill: GMG Group listed by rhysida ransomware
 
-1. Open nvd.nist.gov/vuln/detail/CVE-2026-133968. Note the CVSS score and affected product.
-2. Check CVE-2026-133968 on the CISA KEV list and its EPSS score at first.org/epss. Severity vs likelihood vs reality?
-3. Find the vendor's own advisory. Is there a patch or only a workaround?
-4. Search Shodan or Censys for the product with country:GB. How exposed is the UK?
-5. Write a BLUF: which clients, what action, by when (Cyber Essentials allows 14 days, KEV says sooner).
+1. Search Companies House for 'GMG Group'. Note its SIC code, size and registered region.
+2. Look up rhysida on ransomware.live. How many UK victims has it listed this year?
+3. Search 'rhysida initial access' to find how they usually break in (ATT&CK tactic TA0001).
+4. Which of your clients share this sector or region? Write a two-line BLUF heads-up for them.
+5. Grade your sources with the Admiralty Code, for example C3 for a leak-site claim.
 
 ---
 Sources healthy: 14/17 (failed: ICO enforcement (UK regulator), URLhaus, ThreatFox)
