@@ -1,19 +1,19 @@
-# Threat Intel Field Brief: Tuesday 01 December 2026
+# Threat Intel Field Brief: Wednesday 02 December 2026
 
-_TLP:CLEAR · generated 23:58 UK time · last 36 hours_
+_TLP:CLEAR · generated 11:51 UK time · last 120 hours_
 
 ## Your morning in 30 seconds
 
-- Read first: B... P... listed by SilentRansomGroup ransomware (priority 71).
-- 15 vulnerabilities added to CISA KEV this week. Check clients run none of them.
-- 3 UK organisations named on ransomware leak sites (sectors: Energy & Utilities, Other).
-- 7 stories with strong UK relevance.
+- Read first: Company #308 listed by N0n ransomware (priority 75).
+- 5 vulnerabilities added to CISA KEV this week. Check clients run none of them.
+- 4 UK organisations named on ransomware leak sites (sectors: Energy & Utilities, Not Found, Other).
+- 10 stories with strong UK relevance.
 - 1 botnet C2 servers tracked on UK networks. Block and hunt for them.
 
 ## Top 8 for your UK clients
 
-### 1. [B... P... listed by SilentRansomGroup ransomware](https://www.ransomware.live/id/Qi4uLiBQLi4uQFNpbGVudFJhbnNvbUdyb3Vw)
-**Priority 71** · ransomware.live · UK relevant · _Ransomware, Energy & Utilities_
+### 1. [Company #308 listed by N0n ransomware](https://www.ransomware.live/id/Q29tcGFueSAjMzA4QE4wbg==)
+**Priority 75** · ransomware.live · UK relevant · _Ransomware, Retail, Not Found_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -21,7 +21,25 @@ _TLP:CLEAR · generated 23:58 UK time · last 36 hours_
 
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 2. [Stagg Group listed by interlock ransomware](https://www.ransomware.live/id/U3RhZ2cgR3JvdXBAaW50ZXJsb2Nr)
+### 2. [Company #295 listed by N0n ransomware](https://www.ransomware.live/id/Q29tcGFueSAjMjk1QE4wbg==)
+**Priority 75** · ransomware.live · UK relevant · _Ransomware, Not Found_
+
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+
+**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+
+### 3. [B... P... listed by SilentRansomGroup ransomware](https://www.ransomware.live/id/Qi4uLiBQLi4uQFNpbGVudFJhbnNvbUdyb3Vw)
+**Priority 66** · ransomware.live · UK relevant · _Ransomware, Energy & Utilities_
+
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+
+**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+
+### 4. [Stagg Group listed by interlock ransomware](https://www.ransomware.live/id/U3RhZ2cgR3JvdXBAaW50ZXJsb2Nr)
 **Priority 61** · ransomware.live · UK relevant · _Ransomware, Finance, Legal_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
@@ -30,25 +48,16 @@ _TLP:CLEAR · generated 23:58 UK time · last 36 hours_
 
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 3. [CD GROUP LTD listed by qilin ransomware](https://www.ransomware.live/id/Q0QgR1JPVVAgTFREQHFpbGlu)
-**Priority 61** · ransomware.live · UK relevant · _Ransomware, Other_
+### 5. [Outsourced IT? Make Cyber Essentials easier](https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier)
+**Priority 56** · NCSC UK · UK relevant
 
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+**In plain English:** General security news worth knowing.
 
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+**Do this:** Skim it and note whether any client uses the vendor or product mentioned.
 
-**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+**Enrich next:** Add a TLP label and an Admiralty rating (source reliability + credibility) before sharing
 
-### 4. [Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws](https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html)
-**Priority 49** · The Hacker News · KEV · EPSS 6% · _Exploited vuln, Finance_
-
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
-
-**Do this:** On CISA KEV: patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
-
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
-
-### 5. [CVE-2026-120705: OSGeo GeoServer XML Injection Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-120705)
+### 6. [CVE-2026-120705: OSGeo GeoServer XML Injection Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-120705)
 **Priority 49** · CISA KEV · KEV · EPSS 71% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
@@ -57,32 +66,23 @@ _TLP:CLEAR · generated 23:58 UK time · last 36 hours_
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 6. [NCSC statement on recent post-quantum cryptography research](https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research)
-**Priority 46** · NCSC UK · UK relevant · _Finance_
+### 7. [UK Security Agencies Warn of Major Shift in AI’s Offensive Capabilities](https://www.infosecurity-magazine.com/news/uk-security-agencies-warn-shift/)
+**Priority 48** · Infosecurity Magazine · UK relevant
+
+**In plain English:** General security news worth knowing.
+
+**Do this:** Skim it and note whether any client uses the vendor or product mentioned.
+
+**Enrich next:** Add a TLP label and an Admiralty rating (source reliability + credibility) before sharing
+
+### 8. [FCA Chief Warns UK Financial Sector Not Ready for Cyber Crisis](https://www.infosecurity-magazine.com/news/fca-dont-wait-crisis-before/)
+**Priority 45** · Infosecurity Magazine · UK relevant · _Finance_
 
 **In plain English:** General security news worth knowing.
 
 **Do this:** Skim it and note whether any client uses the vendor or product mentioned.
 
 **Enrich next:** Sector (Finance) → tag every client in that sector and send them a short heads-up
-
-### 7. [CVE-2026-133469: Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-133469)
-**Priority 42** · CISA KEV · KEV · EPSS 33% · _Exploited vuln_
-
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
-
-**Do this:** On CISA KEV (US federal patch deadline 2026-11-28): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
-
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
-
-### 8. [CVE-2026-125160: TYPO3 CMS Information Disclosure Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-125160)
-**Priority 40** · CISA KEV · KEV · EPSS 1% · _Exploited vuln_
-
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
-
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-14): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
-
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
 ## Client request RFI-002: PHP2Shell: critical PHP flaws (CVE-2026-109618, CVE-2026-109619) (Client B)
 
@@ -108,34 +108,34 @@ _TLP:CLEAR · generated 23:58 UK time · last 36 hours_
 
 ## Daily knowledge pack
 
-### Lesson 335: NCSC Early Warning: free enrichment for UK clients
+### Lesson 336: The Admiralty Code: grading sources
 
-Early Warning is a free NCSC service. An organisation registers its IP addresses and domain names, and the NCSC sends alerts when those assets show up in threat feeds: infections, open vulnerable services, or links to attacker infrastructure.
+The Admiralty (NATO) system grades intel with a letter and a number. Letter = source reliability (A completely reliable to E unreliable, F cannot be judged). Number = information credibility (1 confirmed by other sources to 5 improbable, 6 cannot be judged). B2 means usually reliable source, probably true.
 
-> **Think of it like this:** It is like a neighbourhood watch that already knows your house number and phones you when someone suspicious is spotted outside.
+> **Think of it like this:** Like judging a football rumour: is it from the club's official account (A) or a random fan page (E)? And do other outlets confirm it (1) or does it sound made up (5)?
 
-**UK angle:** For a UK MSSP or consultancy this is a cheap win: help each client register. The alerts become another enrichment source tied to their exact assets.
+**UK angle:** The system has British Navy roots and UK police and government analysts still use versions of it, so UK public sector clients recognise it straight away.
 
-**Enrichment tip:** Keep a list of each client's public IP ranges and domains. The same list powers Early Warning, Shodan checks, and matching IOCs against clients.
+**Enrichment tip:** Add an Admiralty grade to every item you forward. The dashboard's 'also reported by' list helps you judge the number: more independent sources means closer to 1.
 
-**Try it today:** Draft a one-line email to a client explaining Early Warning and why they should register.
+**Try it today:** Grade the top three stories in today's brief, for example B2 or C3, and write one line on why.
 
-**Quiz:** What two kinds of asset does an organisation register with Early Warning?  
-_Answer:_ IP addresses and domain names.
+**Quiz:** In the grade 'B2', what does the B describe and what does the 2 describe?  
+_Answer:_ B is source reliability (usually reliable). 2 is information credibility (probably true).
 
-**Word of the day: Exfiltration** · Stealing data by copying it out of a network.
+**Word of the day: Hash** · A fingerprint of a file, such as SHA-256. Change one byte and the hash changes completely.
 
 ### Review (spaced repetition)
 
-- **The NCSC and what it gives you for free** (1d ago): Which UK intelligence agency is the NCSC part of? _Answer: GCHQ._
-- **The Pyramid of Pain** (3d ago): Which is harder for an attacker to change: an IP address or a technique (TTP)? _Answer: A technique. TTPs sit at the top of the pyramid because changing them means changing how the attacker works._
-- **Evaluating feeds** (7d ago): Name three criteria for evaluating a threat feed. _Answer: Any three of: relevance, timeliness, accuracy, completeness, uniqueness._
+- **NCSC Early Warning: free enrichment for UK clients** (1d ago): What two kinds of asset does an organisation register with Early Warning? _Answer: IP addresses and domain names._
+- **CVSS vs EPSS vs KEV** (3d ago): Which of the three tells you a vulnerability is already being used in real attacks? _Answer: KEV. CVSS is severity and EPSS is predicted likelihood._
+- **Building a UK relevance score** (7d ago): Why should a relevance score be explainable? _Answer: So analysts and clients can trust it, challenge it and tune it._
 
-### Enrichment drill: B... P... listed by SilentRansomGroup ransomware
+### Enrichment drill: Company #308 listed by N0n ransomware
 
-1. Search Companies House for 'B... P...'. Note its SIC code, size and registered region.
-2. Look up SilentRansomGroup on ransomware.live. How many UK victims has it listed this year?
-3. Search 'SilentRansomGroup initial access' to find how they usually break in (ATT&CK tactic TA0001).
+1. Search Companies House for 'Company #308'. Note its SIC code, size and registered region.
+2. Look up N0n on ransomware.live. How many UK victims has it listed this year?
+3. Search 'N0n initial access' to find how they usually break in (ATT&CK tactic TA0001).
 4. Which of your clients share this sector or region? Write a two-line BLUF heads-up for them.
 5. Grade your sources with the Admiralty Code, for example C3 for a leak-site claim.
 
