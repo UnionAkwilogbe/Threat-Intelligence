@@ -1,19 +1,19 @@
-# Threat Intel Field Brief: Wednesday 02 December 2026
+# Threat Intel Field Brief: Thursday 03 December 2026
 
-_TLP:CLEAR · generated 11:51 UK time · last 120 hours_
+_TLP:CLEAR · generated 05:13 UK time · last 36 hours_
 
 ## Your morning in 30 seconds
 
-- Read first: Company #308 listed by N0n ransomware (priority 75).
+- Read first: Company #308 listed by N0n ransomware (priority 65).
 - 5 vulnerabilities added to CISA KEV this week. Check clients run none of them.
-- 4 UK organisations named on ransomware leak sites (sectors: Energy & Utilities, Not Found, Other).
-- 10 stories with strong UK relevance.
+- 3 UK organisations named on ransomware leak sites (sectors: Energy & Utilities, Not Found).
+- 9 stories with strong UK relevance.
 - 1 botnet C2 servers tracked on UK networks. Block and hunt for them.
 
 ## Top 8 for your UK clients
 
 ### 1. [Company #308 listed by N0n ransomware](https://www.ransomware.live/id/Q29tcGFueSAjMzA4QE4wbg==)
-**Priority 75** · ransomware.live · UK relevant · _Ransomware, Retail, Not Found_
+**Priority 65** · ransomware.live · UK relevant · _Ransomware, Retail, Not Found_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -22,7 +22,7 @@ _TLP:CLEAR · generated 11:51 UK time · last 120 hours_
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
 ### 2. [Company #295 listed by N0n ransomware](https://www.ransomware.live/id/Q29tcGFueSAjMjk1QE4wbg==)
-**Priority 75** · ransomware.live · UK relevant · _Ransomware, Not Found_
+**Priority 65** · ransomware.live · UK relevant · _Ransomware, Not Found_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -31,7 +31,7 @@ _TLP:CLEAR · generated 11:51 UK time · last 120 hours_
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
 ### 3. [B... P... listed by SilentRansomGroup ransomware](https://www.ransomware.live/id/Qi4uLiBQLi4uQFNpbGVudFJhbnNvbUdyb3Vw)
-**Priority 66** · ransomware.live · UK relevant · _Ransomware, Energy & Utilities_
+**Priority 61** · ransomware.live · UK relevant · _Ransomware, Energy & Utilities_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -39,17 +39,8 @@ _TLP:CLEAR · generated 11:51 UK time · last 120 hours_
 
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 4. [Stagg Group listed by interlock ransomware](https://www.ransomware.live/id/U3RhZ2cgR3JvdXBAaW50ZXJsb2Nr)
-**Priority 61** · ransomware.live · UK relevant · _Ransomware, Finance, Legal_
-
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
-
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
-
-**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
-
-### 5. [Outsourced IT? Make Cyber Essentials easier](https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier)
-**Priority 56** · NCSC UK · UK relevant
+### 4. [Outsourced IT? Make Cyber Essentials easier](https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier)
+**Priority 51** · NCSC UK · UK relevant
 
 **In plain English:** General security news worth knowing.
 
@@ -57,7 +48,7 @@ _TLP:CLEAR · generated 11:51 UK time · last 120 hours_
 
 **Enrich next:** Add a TLP label and an Admiralty rating (source reliability + credibility) before sharing
 
-### 6. [CVE-2026-120705: OSGeo GeoServer XML Injection Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-120705)
+### 5. [CVE-2026-120705: OSGeo GeoServer XML Injection Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-120705)
 **Priority 49** · CISA KEV · KEV · EPSS 71% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
@@ -66,8 +57,8 @@ _TLP:CLEAR · generated 11:51 UK time · last 120 hours_
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 7. [UK Security Agencies Warn of Major Shift in AI’s Offensive Capabilities](https://www.infosecurity-magazine.com/news/uk-security-agencies-warn-shift/)
-**Priority 48** · Infosecurity Magazine · UK relevant
+### 6. [UK Security Agencies Warn of Major Shift in AI’s Offensive Capabilities](https://www.infosecurity-magazine.com/news/uk-security-agencies-warn-shift/)
+**Priority 43** · Infosecurity Magazine · UK relevant
 
 **In plain English:** General security news worth knowing.
 
@@ -75,8 +66,17 @@ _TLP:CLEAR · generated 11:51 UK time · last 120 hours_
 
 **Enrich next:** Add a TLP label and an Admiralty rating (source reliability + credibility) before sharing
 
+### 7. [NCSC advises urgent action on migration to post-quantum cryptography](https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography)
+**Priority 41** · NCSC UK · UK relevant · _Finance_
+
+**In plain English:** General security news worth knowing.
+
+**Do this:** Skim it and note whether any client uses the vendor or product mentioned.
+
+**Enrich next:** Sector (Finance) → tag every client in that sector and send them a short heads-up
+
 ### 8. [FCA Chief Warns UK Financial Sector Not Ready for Cyber Crisis](https://www.infosecurity-magazine.com/news/fca-dont-wait-crisis-before/)
-**Priority 45** · Infosecurity Magazine · UK relevant · _Finance_
+**Priority 40** · Infosecurity Magazine · UK relevant · _Finance_
 
 **In plain English:** General security news worth knowing.
 
@@ -108,28 +108,28 @@ _TLP:CLEAR · generated 11:51 UK time · last 120 hours_
 
 ## Daily knowledge pack
 
-### Lesson 336: The Admiralty Code: grading sources
+### Lesson 337: Traffic Light Protocol (TLP 2.0)
 
-The Admiralty (NATO) system grades intel with a letter and a number. Letter = source reliability (A completely reliable to E unreliable, F cannot be judged). Number = information credibility (1 confirmed by other sources to 5 improbable, 6 cannot be judged). B2 means usually reliable source, probably true.
+TLP labels tell the reader who they may share information with. TLP:CLEAR = anyone. TLP:GREEN = your community, not public. TLP:AMBER = your organisation and its clients who need to know. TLP:AMBER+STRICT = your organisation only. TLP:RED = named recipients only, no further sharing.
 
-> **Think of it like this:** Like judging a football rumour: is it from the club's official account (A) or a random fan page (E)? And do other outlets confirm it (1) or does it sound made up (5)?
+> **Think of it like this:** Like party invitations: CLEAR is a public poster, GREEN is the group chat, AMBER is your family, RED is a whisper to one person.
 
-**UK angle:** The system has British Navy roots and UK police and government analysts still use versions of it, so UK public sector clients recognise it straight away.
+**UK angle:** UK information sharing groups and NCSC partners use TLP. Labelling your client briefs correctly shows maturity and keeps you trusted.
 
-**Enrichment tip:** Add an Admiralty grade to every item you forward. The dashboard's 'also reported by' list helps you judge the number: more independent sources means closer to 1.
+**Enrichment tip:** Enrichment can change the TLP. Mixing a public IOC with a client's internal log data makes the result sensitive, so label it AMBER or stricter.
 
-**Try it today:** Grade the top three stories in today's brief, for example B2 or C3, and write one line on why.
+**Try it today:** Decide a TLP label for today's brief if you forwarded it to a client. What would change if you added their log data?
 
-**Quiz:** In the grade 'B2', what does the B describe and what does the 2 describe?  
-_Answer:_ B is source reliability (usually reliable). 2 is information credibility (probably true).
+**Quiz:** Which TLP label means 'share with anyone, publicly'?  
+_Answer:_ TLP:CLEAR.
 
-**Word of the day: Hash** · A fingerprint of a file, such as SHA-256. Change one byte and the hash changes completely.
+**Word of the day: IOA** · Indicator of Attack. Behaviour showing an attack in progress.
 
 ### Review (spaced repetition)
 
-- **NCSC Early Warning: free enrichment for UK clients** (1d ago): What two kinds of asset does an organisation register with Early Warning? _Answer: IP addresses and domain names._
-- **CVSS vs EPSS vs KEV** (3d ago): Which of the three tells you a vulnerability is already being used in real attacks? _Answer: KEV. CVSS is severity and EPSS is predicted likelihood._
-- **Building a UK relevance score** (7d ago): Why should a relevance score be explainable? _Answer: So analysts and clients can trust it, challenge it and tune it._
+- **The Admiralty Code: grading sources** (1d ago): In the grade 'B2', what does the B describe and what does the 2 describe? _Answer: B is source reliability (usually reliable). 2 is information credibility (probably true)._
+- **The NCSC and what it gives you for free** (3d ago): Which UK intelligence agency is the NCSC part of? _Answer: GCHQ._
+- **Critical national infrastructure and NIS** (7d ago): What is the NCSC framework used to assess many NIS-regulated organisations? _Answer: The Cyber Assessment Framework (CAF)._
 
 ### Enrichment drill: Company #308 listed by N0n ransomware
 
