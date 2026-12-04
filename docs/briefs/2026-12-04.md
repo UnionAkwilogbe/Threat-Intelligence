@@ -1,6 +1,6 @@
 # Threat Intel Field Brief: Friday 04 December 2026
 
-_TLP:CLEAR · generated 10:11 UK time · last 48 hours_
+_TLP:CLEAR · generated 10:12 UK time · last 48 hours_
 
 ## Your morning in 30 seconds
 
