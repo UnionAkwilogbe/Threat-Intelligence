@@ -1,18 +1,27 @@
 # Threat Intel Field Brief: Friday 04 December 2026
 
-_TLP:CLEAR · generated 06:05 UK time · last 36 hours_
+_TLP:CLEAR · generated 10:11 UK time · last 48 hours_
 
 ## Your morning in 30 seconds
 
-- Read first: AstraZeneca PLC listed by Inception ransomware (priority 71).
+- Read first: cavsolutions.co.uk listed by m3rx ransomware (priority 75).
 - 3 vulnerabilities added to CISA KEV this week. Check clients run none of them.
-- 3 UK organisations named on ransomware leak sites (sectors: Healthcare, Manufacturing, Technology).
-- 11 stories with strong UK relevance.
+- 4 UK organisations named on ransomware leak sites (sectors: Healthcare, Manufacturing, Professional Services, Technology).
+- 14 stories with strong UK relevance.
 - 1 botnet C2 servers tracked on UK networks. Block and hunt for them.
 
 ## Top 8 for your UK clients
 
-### 1. [AstraZeneca PLC listed by Inception ransomware](https://www.ransomware.live/id/QXN0cmFaZW5lY2EgUExDQEluY2VwdGlvbg==)
+### 1. [cavsolutions.co.uk listed by m3rx ransomware](https://www.ransomware.live/id/Y2F2c29sdXRpb25zLmNvLnVrQG0zcng=)
+**Priority 75** · ransomware.live · UK relevant · _Ransomware, Education, Professional Services_
+
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+
+**Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
+
+### 2. [AstraZeneca PLC listed by Inception ransomware](https://www.ransomware.live/id/QXN0cmFaZW5lY2EgUExDQEluY2VwdGlvbg==)
 **Priority 71** · ransomware.live · UK relevant · _Ransomware, Data breach, Health / NHS, Healthcare_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
@@ -21,8 +30,8 @@ _TLP:CLEAR · generated 06:05 UK time · last 36 hours_
 
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 2. [Tactive Software Systems listed by Vexy Ransomware ransomware](https://www.ransomware.live/id/VGFjdGl2ZSBTb2Z0d2FyZSBTeXN0ZW1zQFZleHkgUmFuc29td2FyZQ==)
-**Priority 71** · ransomware.live · UK relevant · _Ransomware, Finance, Technology_
+### 3. [Tactive Software Systems listed by Vexy Ransomware ransomware](https://www.ransomware.live/id/VGFjdGl2ZSBTb2Z0d2FyZSBTeXN0ZW1zQFZleHkgUmFuc29td2FyZQ==)
+**Priority 66** · ransomware.live · UK relevant · _Ransomware, Finance, Technology_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -30,7 +39,7 @@ _TLP:CLEAR · generated 06:05 UK time · last 36 hours_
 
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 3. [Wilson J A Display listed by qilin ransomware](https://www.ransomware.live/id/V2lsc29uIEogQSBEaXNwbGF5QHFpbGlu)
+### 4. [Wilson J A Display listed by qilin ransomware](https://www.ransomware.live/id/V2lsc29uIEogQSBEaXNwbGF5QHFpbGlu)
 **Priority 66** · ransomware.live · UK relevant · _Ransomware, Manufacturing_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
@@ -39,7 +48,7 @@ _TLP:CLEAR · generated 06:05 UK time · last 36 hours_
 
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 4. [Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html)
+### 5. [Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html)
 **Priority 53** · The Hacker News · KEV · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
@@ -48,7 +57,16 @@ _TLP:CLEAR · generated 06:05 UK time · last 36 hours_
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 5. [CVE-2026-61500: Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-61500)
+### 6. [Outsourced IT? Make Cyber Essentials easier](https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier)
+**Priority 46** · NCSC UK · UK relevant
+
+**In plain English:** General security news worth knowing.
+
+**Do this:** Skim it and note whether any client uses the vendor or product mentioned.
+
+**Enrich next:** Add a TLP label and an Admiralty rating (source reliability + credibility) before sharing
+
+### 7. [CVE-2026-61500: Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-61500)
 **Priority 46** · CISA KEV · KEV · EPSS 55% · _Exploited vuln, Finance_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
@@ -57,7 +75,7 @@ _TLP:CLEAR · generated 06:05 UK time · last 36 hours_
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 6. [UK tells public services to stop paying the ransomware racket](https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266)
+### 8. [UK tells public services to stop paying the ransomware racket](https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266)
 **Priority 43** · The Register Security · UK relevant · _Ransomware_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
@@ -65,24 +83,6 @@ _TLP:CLEAR · generated 06:05 UK time · last 36 hours_
 **Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
 
 **Enrich next:** Add a TLP label and an Admiralty rating (source reliability + credibility) before sharing
-
-### 7. [UK public sector ransomware payment ban resurfaces](https://www.computerweekly.com/news/366655715/UK-public-sector-ransomware-payment-ban-resurfaces)
-**Priority 43** · Computer Weekly Security · UK relevant · _Ransomware, Finance, Public sector_
-
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
-
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
-
-**Enrich next:** Sector (Finance, Public sector) → tag every client in that sector and send them a short heads-up
-
-### 8. [UK Plans Ransomware Payment Ban and Mandatory Reporting For Firms](https://www.infosecurity-magazine.com/news/uk-ransomware-payment-ban-1/)
-**Priority 43** · Infosecurity Magazine · UK relevant · _Ransomware, Finance_
-
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
-
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
-
-**Enrich next:** Sector (Finance) → tag every client in that sector and send them a short heads-up
 
 ## Client request RFI-002: PHP2Shell: critical PHP flaws (CVE-2026-109618, CVE-2026-109619) (Client B)
 
@@ -131,11 +131,11 @@ _Answer:_ Likely (or probable).
 - **NCSC Early Warning: free enrichment for UK clients** (3d ago): What two kinds of asset does an organisation register with Early Warning? _Answer: IP addresses and domain names._
 - **What is data enrichment?** (7d ago): In one sentence, what is the goal of enrichment? _Answer: To add enough context to a raw indicator that someone can make a decision with it._
 
-### Enrichment drill: AstraZeneca PLC listed by Inception ransomware
+### Enrichment drill: cavsolutions.co.uk listed by m3rx ransomware
 
-1. Search Companies House for 'AstraZeneca PLC'. Note its SIC code, size and registered region.
-2. Look up Inception on ransomware.live. How many UK victims has it listed this year?
-3. Search 'Inception initial access' to find how they usually break in (ATT&CK tactic TA0001).
+1. Search Companies House for 'cavsolutions.co.uk'. Note its SIC code, size and registered region.
+2. Look up m3rx on ransomware.live. How many UK victims has it listed this year?
+3. Search 'm3rx initial access' to find how they usually break in (ATT&CK tactic TA0001).
 4. Which of your clients share this sector or region? Write a two-line BLUF heads-up for them.
 5. Grade your sources with the Admiralty Code, for example C3 for a leak-site claim.
 
