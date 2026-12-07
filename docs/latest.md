@@ -1,18 +1,18 @@
-# Threat Intel Field Brief: Sunday 06 December 2026
+# Threat Intel Field Brief: Monday 07 December 2026
 
-_TLP:CLEAR · generated 14:30 UK time · last 36 hours_
+_TLP:CLEAR · generated 10:42 UK time · last 72 hours_
 
 ## Your morning in 30 seconds
 
-- Read first: Duckor Metzger & Wynne listed by qilin ransomware (priority 71).
-- 6 vulnerabilities added to CISA KEV this week. Check clients run none of them.
-- 2 UK organisations named on ransomware leak sites (sectors: Manufacturing, Professional Services).
+- Read first: Ackroyd Legal LLP listed by 2027 Dataleaks ransomware (priority 70).
+- 4 vulnerabilities added to CISA KEV this week. Check clients run none of them.
+- 45 UK organisations named on ransomware leak sites (sectors: Manufacturing, Not Found, Professional Services, Retail & E-Commerce).
 - 1 botnet C2 servers tracked on UK networks. Block and hunt for them.
 
 ## Top 8 for your UK clients
 
-### 1. [Duckor Metzger & Wynne listed by qilin ransomware](https://www.ransomware.live/id/RHVja29yIE1ldHpnZXIgJiBXeW5uZUBxaWxpbg==)
-**Priority 71** · ransomware.live · UK relevant · _Ransomware, Professional Services_
+### 1. [Ackroyd Legal LLP listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/QWNrcm95ZCBMZWdhbCBMTFBAMjAyNyBEYXRhbGVha3M=)
+**Priority 70** · ransomware.live · UK relevant · _Ransomware, Finance, Legal_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -20,7 +20,43 @@ _TLP:CLEAR · generated 14:30 UK time · last 36 hours_
 
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 2. [NCM Engineering listed by qilin ransomware](https://www.ransomware.live/id/TkNNIEVuZ2luZWVyaW5nQHFpbGlu)
+### 2. [Ashtons Legal listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/QXNodG9ucyBMZWdhbEAyMDI3IERhdGFsZWFrcw==)
+**Priority 70** · ransomware.live · UK relevant · _Ransomware, Legal, Professional Services_
+
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+
+**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+
+### 3. [Berry Smith listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/QmVycnkgU21pdGhAMjAyNyBEYXRhbGVha3M=)
+**Priority 70** · ransomware.live · UK relevant · _Ransomware, Finance, Professional Services_
+
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+
+**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+
+### 4. [42br.com listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/NDJici5jb21AMjAyNyBEYXRhbGVha3M=)
+**Priority 70** · ransomware.live · UK relevant · _Ransomware, Finance, Legal_
+
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+
+**Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
+
+### 5. [Duckor Metzger & Wynne listed by qilin ransomware](https://www.ransomware.live/id/RHVja29yIE1ldHpnZXIgJiBXeW5uZUBxaWxpbg==)
+**Priority 61** · ransomware.live · UK relevant · _Ransomware, Professional Services_
+
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+
+**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+
+### 6. [NCM Engineering listed by qilin ransomware](https://www.ransomware.live/id/TkNNIEVuZ2luZWVyaW5nQHFpbGlu)
 **Priority 61** · ransomware.live · UK relevant · _Ransomware, Manufacturing_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
@@ -29,59 +65,23 @@ _TLP:CLEAR · generated 14:30 UK time · last 36 hours_
 
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 3. [CVE-2026-61500: Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-61500)
-**Priority 46** · CISA KEV · KEV · EPSS 55% · _Exploited vuln, Finance_
+### 7. [Company #355 listed by N0n ransomware](https://www.ransomware.live/id/Q29tcGFueSAjMzU1QE4wbg==)
+**Priority 60** · ransomware.live · UK relevant · _Ransomware, Not Found_
 
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-03): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
 
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 4. [CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)
-**Priority 43** · The Hacker News · KEV · EPSS 1% · _Exploited vuln_
+### 8. [Company #354 listed by N0n ransomware](https://www.ransomware.live/id/Q29tcGFueSAjMzU0QE4wbg==)
+**Priority 60** · ransomware.live · UK relevant · _Ransomware, Not Found_
 
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
-**Do this:** On CISA KEV: patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
 
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
-
-### 5. [CVE-2026-139934: Microsoft Azure API Management Incorrect Authorization Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-139934)
-**Priority 35** · CISA KEV · KEV · EPSS 1% · _Exploited vuln_
-
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
-
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-07): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
-
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
-
-### 6. [CVE-2026-80326: Ping Identity PingIDM Improper Preservation of Permissions Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-80326)
-**Priority 35** · CISA KEV · KEV · EPSS 1% · _Exploited vuln_
-
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
-
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-07): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
-
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
-
-### 7. [CVE-2026-87887: Acronis Acronis Backup Incorrect Authorization Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-87887)
-**Priority 35** · CISA KEV · KEV · EPSS 2% · _Exploited vuln_
-
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
-
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-17): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
-
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
-
-### 8. [CVE-2026-125160: TYPO3 CMS Information Disclosure Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-125160)
-**Priority 35** · CISA KEV · KEV · EPSS 1% · _Exploited vuln_
-
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
-
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-14): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
-
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
 ## Client request RFI-002: PHP2Shell: critical PHP flaws (CVE-2026-109618, CVE-2026-109619) (Client B)
 
@@ -107,34 +107,34 @@ _TLP:CLEAR · generated 14:30 UK time · last 36 hours_
 
 ## Daily knowledge pack
 
-### Lesson 340: Priority Intelligence Requirements (PIRs)
+### Lesson 341: Companies House as an enrichment source
 
-PIRs are the handful of questions a client most needs answered, written down and agreed. Example: 'Is any ransomware group targeting UK law firms using our VPN vendor?' Every feed and enrichment step should serve at least one PIR.
+Companies House is the UK register of companies. Its free API returns a company's registered address, status, SIC codes (what industry it is in), officers (directors), filing history and parent companies.
 
-> **Think of it like this:** A shopping list. Without one you come home with 40 things and forget the milk.
+> **Think of it like this:** A UK company's birth certificate, CV and family tree in one place.
 
-**UK angle:** Tie PIRs to UK specifics: the client's sector, their regulator (FCA, ICO, Ofcom, Ofgem), their key suppliers, and their main technology.
+**UK angle:** When a UK victim appears on a ransomware leak site, Companies House tells you its sector, size and group structure. That lets you warn clients in the same sector or supply chain.
 
-**Enrichment tip:** Store PIRs per client as keywords (sector, vendors, brands). Then auto-tag every incoming story against them. This dashboard's sector tags are a first step.
+**Enrichment tip:** Map SIC codes to your sectors. For example 86xxx = human health, 64xxx = financial services, 69xxx = legal and accounting. Tag victims and clients the same way so matches are automatic.
 
-**Try it today:** Write three PIRs for one real or imagined UK client.
+**Try it today:** Search a UK company from today's ransomware list at find-and-update.company-information.service.gov.uk and note its SIC code.
 
-**Quiz:** Why do PIRs make enrichment faster?  
-_Answer:_ They tell you which context matters, so you only enrich what answers the client's questions.
+**Quiz:** What does a SIC code tell you about a company?  
+_Answer:_ Its industry or type of business activity.
 
-**Word of the day: Infostealer** · Malware that steals saved passwords, cookies and session tokens from a computer.
+**Word of the day: KEV** · CISA's Known Exploited Vulnerabilities catalogue: bugs confirmed to be used in real attacks.
 
 ### Review (spaced repetition)
 
-- **The intelligence cycle** (1d ago): Which two stages of the cycle are most often skipped? _Answer: Direction (setting requirements) and Feedback._
-- **Traffic Light Protocol (TLP 2.0)** (3d ago): Which TLP label means 'share with anyone, publicly'? _Answer: TLP:CLEAR._
-- **CVSS vs EPSS vs KEV** (7d ago): Which of the three tells you a vulnerability is already being used in real attacks? _Answer: KEV. CVSS is severity and EPSS is predicted likelihood._
+- **Priority Intelligence Requirements (PIRs)** (1d ago): Why do PIRs make enrichment faster? _Answer: They tell you which context matters, so you only enrich what answers the client's questions._
+- **The PHIA probability yardstick** (3d ago): Which yardstick term covers roughly 55-75%? _Answer: Likely (or probable)._
+- **The NCSC and what it gives you for free** (7d ago): Which UK intelligence agency is the NCSC part of? _Answer: GCHQ._
 
-### Enrichment drill: Duckor Metzger & Wynne listed by qilin ransomware
+### Enrichment drill: Ackroyd Legal LLP listed by 2027 Dataleaks ransomware
 
-1. Search Companies House for 'Duckor Metzger & Wynne'. Note its SIC code, size and registered region.
-2. Look up qilin on ransomware.live. How many UK victims has it listed this year?
-3. Search 'qilin initial access' to find how they usually break in (ATT&CK tactic TA0001).
+1. Search Companies House for 'Ackroyd Legal LLP'. Note its SIC code, size and registered region.
+2. Look up 2027 Dataleaks on ransomware.live. How many UK victims has it listed this year?
+3. Search '2027 Dataleaks initial access' to find how they usually break in (ATT&CK tactic TA0001).
 4. Which of your clients share this sector or region? Write a two-line BLUF heads-up for them.
 5. Grade your sources with the Admiralty Code, for example C3 for a leak-site claim.
 
