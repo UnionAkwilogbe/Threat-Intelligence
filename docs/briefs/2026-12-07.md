@@ -1,45 +1,19 @@
 # Threat Intel Field Brief: Monday 07 December 2026
 
-_TLP:CLEAR · generated 10:42 UK time · last 72 hours_
+_TLP:CLEAR · generated 17:12 UK time · last 72 hours_
 
 ## Your morning in 30 seconds
 
-- Read first: Ackroyd Legal LLP listed by 2027 Dataleaks ransomware (priority 70).
+- Read first: homeinstead.co.uk listed by lockbit5 ransomware (priority 75).
 - 4 vulnerabilities added to CISA KEV this week. Check clients run none of them.
-- 45 UK organisations named on ransomware leak sites (sectors: Manufacturing, Not Found, Professional Services, Retail & E-Commerce).
+- 46 UK organisations named on ransomware leak sites (sectors: Healthcare, Manufacturing, Not Found, Professional Services).
+- 2 stories with strong UK relevance.
 - 1 botnet C2 servers tracked on UK networks. Block and hunt for them.
 
 ## Top 8 for your UK clients
 
-### 1. [Ackroyd Legal LLP listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/QWNrcm95ZCBMZWdhbCBMTFBAMjAyNyBEYXRhbGVha3M=)
-**Priority 70** · ransomware.live · UK relevant · _Ransomware, Finance, Legal_
-
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
-
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
-
-**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
-
-### 2. [Ashtons Legal listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/QXNodG9ucyBMZWdhbEAyMDI3IERhdGFsZWFrcw==)
-**Priority 70** · ransomware.live · UK relevant · _Ransomware, Legal, Professional Services_
-
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
-
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
-
-**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
-
-### 3. [Berry Smith listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/QmVycnkgU21pdGhAMjAyNyBEYXRhbGVha3M=)
-**Priority 70** · ransomware.live · UK relevant · _Ransomware, Finance, Professional Services_
-
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
-
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
-
-**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
-
-### 4. [42br.com listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/NDJici5jb21AMjAyNyBEYXRhbGVha3M=)
-**Priority 70** · ransomware.live · UK relevant · _Ransomware, Finance, Legal_
+### 1. [homeinstead.co.uk listed by lockbit5 ransomware](https://www.ransomware.live/id/aG9tZWluc3RlYWQuY28udWtAbG9ja2JpdDU=)
+**Priority 75** · ransomware.live · UK relevant · _Ransomware, Healthcare_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -47,7 +21,52 @@ _TLP:CLEAR · generated 10:42 UK time · last 72 hours_
 
 **Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
 
-### 5. [Duckor Metzger & Wynne listed by qilin ransomware](https://www.ransomware.live/id/RHVja29yIE1ldHpnZXIgJiBXeW5uZUBxaWxpbg==)
+### 2. [Avery Healthcare listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/QXZlcnkgSGVhbHRoY2FyZUAyMDI3IERhdGFsZWFrcw==)
+**Priority 75** · ransomware.live · UK relevant · _Ransomware, Health / NHS, Healthcare_
+
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+
+**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+
+### 3. [Ackroyd Legal LLP listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/QWNrcm95ZCBMZWdhbCBMTFBAMjAyNyBEYXRhbGVha3M=)
+**Priority 65** · ransomware.live · UK relevant · _Ransomware, Finance, Legal_
+
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+
+**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+
+### 4. [Ashtons Legal listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/QXNodG9ucyBMZWdhbEAyMDI3IERhdGFsZWFrcw==)
+**Priority 65** · ransomware.live · UK relevant · _Ransomware, Legal, Professional Services_
+
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+
+**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+
+### 5. [Berry Smith listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/QmVycnkgU21pdGhAMjAyNyBEYXRhbGVha3M=)
+**Priority 65** · ransomware.live · UK relevant · _Ransomware, Finance, Professional Services_
+
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+
+**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+
+### 6. [42br.com listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/NDJici5jb21AMjAyNyBEYXRhbGVha3M=)
+**Priority 65** · ransomware.live · UK relevant · _Ransomware, Finance, Legal_
+
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+
+**Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
+
+### 7. [Duckor Metzger & Wynne listed by qilin ransomware](https://www.ransomware.live/id/RHVja29yIE1ldHpnZXIgJiBXeW5uZUBxaWxpbg==)
 **Priority 61** · ransomware.live · UK relevant · _Ransomware, Professional Services_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
@@ -56,25 +75,7 @@ _TLP:CLEAR · generated 10:42 UK time · last 72 hours_
 
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 6. [NCM Engineering listed by qilin ransomware](https://www.ransomware.live/id/TkNNIEVuZ2luZWVyaW5nQHFpbGlu)
-**Priority 61** · ransomware.live · UK relevant · _Ransomware, Manufacturing_
-
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
-
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
-
-**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
-
-### 7. [Company #355 listed by N0n ransomware](https://www.ransomware.live/id/Q29tcGFueSAjMzU1QE4wbg==)
-**Priority 60** · ransomware.live · UK relevant · _Ransomware, Not Found_
-
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
-
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
-
-**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
-
-### 8. [Company #354 listed by N0n ransomware](https://www.ransomware.live/id/Q29tcGFueSAjMzU0QE4wbg==)
+### 8. [Company #355 listed by N0n ransomware](https://www.ransomware.live/id/Q29tcGFueSAjMzU1QE4wbg==)
 **Priority 60** · ransomware.live · UK relevant · _Ransomware, Not Found_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
@@ -130,11 +131,11 @@ _Answer:_ Its industry or type of business activity.
 - **The PHIA probability yardstick** (3d ago): Which yardstick term covers roughly 55-75%? _Answer: Likely (or probable)._
 - **The NCSC and what it gives you for free** (7d ago): Which UK intelligence agency is the NCSC part of? _Answer: GCHQ._
 
-### Enrichment drill: Ackroyd Legal LLP listed by 2027 Dataleaks ransomware
+### Enrichment drill: homeinstead.co.uk listed by lockbit5 ransomware
 
-1. Search Companies House for 'Ackroyd Legal LLP'. Note its SIC code, size and registered region.
-2. Look up 2027 Dataleaks on ransomware.live. How many UK victims has it listed this year?
-3. Search '2027 Dataleaks initial access' to find how they usually break in (ATT&CK tactic TA0001).
+1. Search Companies House for 'homeinstead.co.uk'. Note its SIC code, size and registered region.
+2. Look up lockbit5 on ransomware.live. How many UK victims has it listed this year?
+3. Search 'lockbit5 initial access' to find how they usually break in (ATT&CK tactic TA0001).
 4. Which of your clients share this sector or region? Write a two-line BLUF heads-up for them.
 5. Grade your sources with the Admiralty Code, for example C3 for a leak-site claim.
 
