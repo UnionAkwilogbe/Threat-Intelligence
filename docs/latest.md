@@ -1,19 +1,19 @@
-# Threat Intel Field Brief: Monday 07 December 2026
+# Threat Intel Field Brief: Tuesday 08 December 2026
 
-_TLP:CLEAR · generated 17:12 UK time · last 72 hours_
+_TLP:CLEAR · generated 09:17 UK time · last 36 hours_
 
 ## Your morning in 30 seconds
 
-- Read first: homeinstead.co.uk listed by lockbit5 ransomware (priority 75).
-- 4 vulnerabilities added to CISA KEV this week. Check clients run none of them.
-- 46 UK organisations named on ransomware leak sites (sectors: Healthcare, Manufacturing, Not Found, Professional Services).
+- Read first: homeinstead.co.uk listed by lockbit5 ransomware (priority 70).
+- 5 vulnerabilities added to CISA KEV this week. Check clients run none of them.
+- 2 UK organisations named on ransomware leak sites (sectors: Healthcare).
 - 2 stories with strong UK relevance.
 - 1 botnet C2 servers tracked on UK networks. Block and hunt for them.
 
 ## Top 8 for your UK clients
 
 ### 1. [homeinstead.co.uk listed by lockbit5 ransomware](https://www.ransomware.live/id/aG9tZWluc3RlYWQuY28udWtAbG9ja2JpdDU=)
-**Priority 75** · ransomware.live · UK relevant · _Ransomware, Healthcare_
+**Priority 70** · ransomware.live · UK relevant · _Ransomware, Healthcare_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -22,7 +22,7 @@ _TLP:CLEAR · generated 17:12 UK time · last 72 hours_
 **Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
 
 ### 2. [Avery Healthcare listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/QXZlcnkgSGVhbHRoY2FyZUAyMDI3IERhdGFsZWFrcw==)
-**Priority 75** · ransomware.live · UK relevant · _Ransomware, Health / NHS, Healthcare_
+**Priority 70** · ransomware.live · UK relevant · _Ransomware, Health / NHS, Healthcare_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -30,59 +30,59 @@ _TLP:CLEAR · generated 17:12 UK time · last 72 hours_
 
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 3. [Ackroyd Legal LLP listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/QWNrcm95ZCBMZWdhbCBMTFBAMjAyNyBEYXRhbGVha3M=)
-**Priority 65** · ransomware.live · UK relevant · _Ransomware, Finance, Legal_
+### 3. [CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts](https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html)
+**Priority 53** · The Hacker News · KEV · _Exploited vuln_
 
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+**Do this:** On CISA KEV: patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
 
-**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 4. [Ashtons Legal listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/QXNodG9ucyBMZWdhbEAyMDI3IERhdGFsZWFrcw==)
-**Priority 65** · ransomware.live · UK relevant · _Ransomware, Legal, Professional Services_
+### 4. [CISA warns of Microsoft Azure vulnerability exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/)
+**Priority 52** · BleepingComputer · KEV · EPSS 3% · _Exploited vuln, Public sector_
 
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+**Do this:** On CISA KEV: patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
 
-**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 5. [Berry Smith listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/QmVycnkgU21pdGhAMjAyNyBEYXRhbGVha3M=)
-**Priority 65** · ransomware.live · UK relevant · _Ransomware, Finance, Professional Services_
+### 5. [Reddit Withdraws Appeal Over £14.5m Data Privacy Fine](https://www.infosecurity-magazine.com/news/reddit-withdraws-appeal-145m-data/)
+**Priority 36** · Infosecurity Magazine · UK relevant
 
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+**In plain English:** General security news worth knowing.
 
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+**Do this:** Skim it and note whether any client uses the vendor or product mentioned.
 
-**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+**Enrich next:** Add a TLP label and an Admiralty rating (source reliability + credibility) before sharing
 
-### 6. [42br.com listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/NDJici5jb21AMjAyNyBEYXRhbGVha3M=)
-**Priority 65** · ransomware.live · UK relevant · _Ransomware, Finance, Legal_
+### 6. [CVE-2026-80325: Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-80325)
+**Priority 36** · CISA KEV · KEV · EPSS 3% · _Exploited vuln_
 
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+**Do this:** On CISA KEV (US federal patch deadline 2026-12-07): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
 
-**Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 7. [Duckor Metzger & Wynne listed by qilin ransomware](https://www.ransomware.live/id/RHVja29yIE1ldHpnZXIgJiBXeW5uZUBxaWxpbg==)
-**Priority 61** · ransomware.live · UK relevant · _Ransomware, Professional Services_
+### 7. [CVE-2026-80326: Ping Identity PingIDM Improper Preservation of Permissions Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-80326)
+**Priority 36** · CISA KEV · KEV · EPSS 3% · _Exploited vuln_
 
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+**Do this:** On CISA KEV (US federal patch deadline 2026-12-07): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
 
-**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 8. [Company #355 listed by N0n ransomware](https://www.ransomware.live/id/Q29tcGFueSAjMzU1QE4wbg==)
-**Priority 60** · ransomware.live · UK relevant · _Ransomware, Not Found_
+### 8. [SIM swap fraud: how criminals use phone numbers to access your online accounts](https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts)
+**Priority 35** · NCSC UK · _Fraud / Scam, Identity / MFA_
 
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+**In plain English:** Tricks aimed at stealing money, often by pretending to be a trusted brand or person.
 
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+**Do this:** Watch for lookalike domains of client brands (typosquats). UK victims report to Action Fraud (England, Wales, NI) or Police Scotland.
 
-**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+**Enrich next:** Add a TLP label and an Admiralty rating (source reliability + credibility) before sharing
 
 ## Client request RFI-002: PHP2Shell: critical PHP flaws (CVE-2026-109618, CVE-2026-109619) (Client B)
 
@@ -108,28 +108,28 @@ _TLP:CLEAR · generated 17:12 UK time · last 72 hours_
 
 ## Daily knowledge pack
 
-### Lesson 341: Companies House as an enrichment source
+### Lesson 342: IPs, ASNs and RIPE
 
-Companies House is the UK register of companies. Its free API returns a company's registered address, status, SIC codes (what industry it is in), officers (directors), filing history and parent companies.
+Every public IP belongs to a network called an Autonomous System, identified by an ASN (for example AS2856 is BT). RIPE NCC is the registry for Europe, including the UK. RIPEstat (stat.ripe.net) shows who owns an IP, its ASN, country and routing history for free.
 
-> **Think of it like this:** A UK company's birth certificate, CV and family tree in one place.
+> **Think of it like this:** The IP is a house number. The ASN is the estate or landlord who owns the whole street.
 
-**UK angle:** When a UK victim appears on a ransomware leak site, Companies House tells you its sector, size and group structure. That lets you warn clients in the same sector or supply chain.
+**UK angle:** Knowing whether a malicious IP sits in a UK ASN changes the response. UK hosting means UK law enforcement and UK providers can act, and it may mean a compromised UK business rather than attacker-owned infrastructure.
 
-**Enrichment tip:** Map SIC codes to your sectors. For example 86xxx = human health, 64xxx = financial services, 69xxx = legal and accounting. Tag victims and clients the same way so matches are automatic.
+**Enrichment tip:** Always add ASN name and country to an IP. Flag known residential ISPs (BT, Sky, Virgin Media) because these IPs are often compromised home devices or proxies, not attacker servers.
 
-**Try it today:** Search a UK company from today's ransomware list at find-and-update.company-information.service.gov.uk and note its SIC code.
+**Try it today:** Look up one C2 IP from today's Feodo list on stat.ripe.net. Who owns it?
 
-**Quiz:** What does a SIC code tell you about a company?  
-_Answer:_ Its industry or type of business activity.
+**Quiz:** Which regional registry covers UK IP addresses?  
+_Answer:_ RIPE NCC.
 
-**Word of the day: KEV** · CISA's Known Exploited Vulnerabilities catalogue: bugs confirmed to be used in real attacks.
+**Word of the day: Lateral movement** · An attacker moving from the first machine they took over to other machines in the network.
 
 ### Review (spaced repetition)
 
-- **Priority Intelligence Requirements (PIRs)** (1d ago): Why do PIRs make enrichment faster? _Answer: They tell you which context matters, so you only enrich what answers the client's questions._
-- **The PHIA probability yardstick** (3d ago): Which yardstick term covers roughly 55-75%? _Answer: Likely (or probable)._
-- **The NCSC and what it gives you for free** (7d ago): Which UK intelligence agency is the NCSC part of? _Answer: GCHQ._
+- **Companies House as an enrichment source** (1d ago): What does a SIC code tell you about a company? _Answer: Its industry or type of business activity._
+- **The intelligence cycle** (3d ago): Which two stages of the cycle are most often skipped? _Answer: Direction (setting requirements) and Feedback._
+- **NCSC Early Warning: free enrichment for UK clients** (7d ago): What two kinds of asset does an organisation register with Early Warning? _Answer: IP addresses and domain names._
 
 ### Enrichment drill: homeinstead.co.uk listed by lockbit5 ransomware
 
