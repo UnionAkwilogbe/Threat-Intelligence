@@ -1,19 +1,19 @@
 # Threat Intel Field Brief: Tuesday 08 December 2026
 
-_TLP:CLEAR · generated 09:17 UK time · last 36 hours_
+_TLP:CLEAR · generated 16:52 UK time · last 36 hours_
 
 ## Your morning in 30 seconds
 
-- Read first: homeinstead.co.uk listed by lockbit5 ransomware (priority 70).
+- Read first: familywall.com listed by Kotik ransomware (priority 71).
 - 5 vulnerabilities added to CISA KEV this week. Check clients run none of them.
-- 2 UK organisations named on ransomware leak sites (sectors: Healthcare).
+- 3 UK organisations named on ransomware leak sites (sectors: Healthcare, Technology).
 - 2 stories with strong UK relevance.
 - 1 botnet C2 servers tracked on UK networks. Block and hunt for them.
 
 ## Top 8 for your UK clients
 
-### 1. [homeinstead.co.uk listed by lockbit5 ransomware](https://www.ransomware.live/id/aG9tZWluc3RlYWQuY28udWtAbG9ja2JpdDU=)
-**Priority 70** · ransomware.live · UK relevant · _Ransomware, Healthcare_
+### 1. [familywall.com listed by Kotik ransomware](https://www.ransomware.live/id/ZmFtaWx5d2FsbC5jb21AS290aWs=)
+**Priority 71** · ransomware.live · UK relevant · _Ransomware, Technology_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -21,8 +21,17 @@ _TLP:CLEAR · generated 09:17 UK time · last 36 hours_
 
 **Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
 
-### 2. [Avery Healthcare listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/QXZlcnkgSGVhbHRoY2FyZUAyMDI3IERhdGFsZWFrcw==)
-**Priority 70** · ransomware.live · UK relevant · _Ransomware, Health / NHS, Healthcare_
+### 2. [homeinstead.co.uk listed by lockbit5 ransomware](https://www.ransomware.live/id/aG9tZWluc3RlYWQuY28udWtAbG9ja2JpdDU=)
+**Priority 65** · ransomware.live · UK relevant · _Ransomware, Healthcare_
+
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+
+**Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
+
+### 3. [Avery Healthcare listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/QXZlcnkgSGVhbHRoY2FyZUAyMDI3IERhdGFsZWFrcw==)
+**Priority 65** · ransomware.live · UK relevant · _Ransomware, Health / NHS, Healthcare_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -30,8 +39,8 @@ _TLP:CLEAR · generated 09:17 UK time · last 36 hours_
 
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 3. [CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts](https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html)
-**Priority 53** · The Hacker News · KEV · _Exploited vuln_
+### 4. [CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts](https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html)
+**Priority 54** · The Hacker News · KEV · EPSS 3% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
@@ -39,26 +48,17 @@ _TLP:CLEAR · generated 09:17 UK time · last 36 hours_
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 4. [CISA warns of Microsoft Azure vulnerability exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/)
-**Priority 52** · BleepingComputer · KEV · EPSS 3% · _Exploited vuln, Public sector_
+### 5. [CVE-2026-80325: Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-80325)
+**Priority 41** · CISA KEV · KEV · EPSS 32% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
-**Do this:** On CISA KEV: patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+**Do this:** On CISA KEV (US federal patch deadline 2026-12-07): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 5. [Reddit Withdraws Appeal Over £14.5m Data Privacy Fine](https://www.infosecurity-magazine.com/news/reddit-withdraws-appeal-145m-data/)
-**Priority 36** · Infosecurity Magazine · UK relevant
-
-**In plain English:** General security news worth knowing.
-
-**Do this:** Skim it and note whether any client uses the vendor or product mentioned.
-
-**Enrich next:** Add a TLP label and an Admiralty rating (source reliability + credibility) before sharing
-
-### 6. [CVE-2026-80325: Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-80325)
-**Priority 36** · CISA KEV · KEV · EPSS 3% · _Exploited vuln_
+### 6. [CVE-2026-139934: Microsoft Azure API Management Incorrect Authorization Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-139934)
+**Priority 36** · CISA KEV · KEV · EPSS 4% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
@@ -131,11 +131,11 @@ _Answer:_ RIPE NCC.
 - **The intelligence cycle** (3d ago): Which two stages of the cycle are most often skipped? _Answer: Direction (setting requirements) and Feedback._
 - **NCSC Early Warning: free enrichment for UK clients** (7d ago): What two kinds of asset does an organisation register with Early Warning? _Answer: IP addresses and domain names._
 
-### Enrichment drill: homeinstead.co.uk listed by lockbit5 ransomware
+### Enrichment drill: familywall.com listed by Kotik ransomware
 
-1. Search Companies House for 'homeinstead.co.uk'. Note its SIC code, size and registered region.
-2. Look up lockbit5 on ransomware.live. How many UK victims has it listed this year?
-3. Search 'lockbit5 initial access' to find how they usually break in (ATT&CK tactic TA0001).
+1. Search Companies House for 'familywall.com'. Note its SIC code, size and registered region.
+2. Look up Kotik on ransomware.live. How many UK victims has it listed this year?
+3. Search 'Kotik initial access' to find how they usually break in (ATT&CK tactic TA0001).
 4. Which of your clients share this sector or region? Write a two-line BLUF heads-up for them.
 5. Grade your sources with the Admiralty Code, for example C3 for a leak-site claim.
 
