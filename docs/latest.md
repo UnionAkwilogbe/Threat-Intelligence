@@ -1,19 +1,19 @@
-# Threat Intel Field Brief: Wednesday 09 December 2026
+# Threat Intel Field Brief: Thursday 10 December 2026
 
-_TLP:CLEAR · generated 19:05 UK time · last 36 hours_
+_TLP:CLEAR · generated 09:22 UK time · last 36 hours_
 
 ## Your morning in 30 seconds
 
-- Read first: Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET (priority 100).
-- 9 vulnerabilities added to CISA KEV this week. Check clients run none of them.
-- 3 UK organisations named on ransomware leak sites (sectors: Not Found, Other).
-- 6 stories with strong UK relevance.
+- Read first: Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET (priority 97).
+- 10 vulnerabilities added to CISA KEV this week. Check clients run none of them.
+- 16 UK organisations named on ransomware leak sites (sectors: Agriculture and Food Production, Financial Services, Other, Professional Services).
+- 5 stories with strong UK relevance.
 - 1 botnet C2 servers tracked on UK networks. Block and hunt for them.
 
 ## Top 8 for your UK clients
 
 ### 1. [Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET](https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet)
-**Priority 100** · NCSC UK · KEV · EPSS 9% · UK relevant · _Exploited vuln_
+**Priority 97** · NCSC UK · KEV · EPSS 9% · UK relevant · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
@@ -21,8 +21,8 @@ _TLP:CLEAR · generated 19:05 UK time · last 36 hours_
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 2. [Quattro Group listed by qilin ransomware](https://www.ransomware.live/id/UXVhdHRybyBHcm91cEBxaWxpbg==)
-**Priority 71** · ransomware.live · UK relevant · _Ransomware, Other_
+### 2. [Muras Baker Jones Limited listed by spacebears ransomware](https://www.ransomware.live/id/TXVyYXMgQmFrZXIgSm9uZXMgTGltaXRlZEBzcGFjZWJlYXJz)
+**Priority 75** · ransomware.live · UK relevant · _Ransomware, Finance, Retail & E-Commerce_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -30,8 +30,8 @@ _TLP:CLEAR · generated 19:05 UK time · last 36 hours_
 
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 3. [Sck Contractors listed by play ransomware](https://www.ransomware.live/id/U2NrIENvbnRyYWN0b3JzQHBsYXk=)
-**Priority 66** · ransomware.live · UK relevant · _Ransomware, Other_
+### 3. [Wickes listed by N0n ransomware](https://www.ransomware.live/id/V2lja2VzQE4wbg==)
+**Priority 70** · ransomware.live · UK relevant · _Ransomware, Retail, Retail & E-Commerce_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -39,8 +39,17 @@ _TLP:CLEAR · generated 19:05 UK time · last 36 hours_
 
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 4. [alanbiller.com listed by BrainCipher ransomware](https://www.ransomware.live/id/YWxhbmJpbGxlci5jb21AQnJhaW5DaXBoZXI=)
-**Priority 61** · ransomware.live · UK relevant · _Ransomware, Not Found_
+### 4. [Ted Baker listed by N0n ransomware](https://www.ransomware.live/id/VGVkIEJha2VyQE4wbg==)
+**Priority 70** · ransomware.live · UK relevant · _Ransomware, Retail, Retail & E-Commerce_
+
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+
+**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+
+### 5. [SportsShoes.com Group Limited listed by N0n ransomware](https://www.ransomware.live/id/U3BvcnRzU2hvZXMuY29tIEdyb3VwIExpbWl0ZWRATjBu)
+**Priority 70** · ransomware.live · UK relevant · _Ransomware, Retail, Retail & E-Commerce_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -48,41 +57,32 @@ _TLP:CLEAR · generated 19:05 UK time · last 36 hours_
 
 **Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
 
-### 5. [UK Government Unveils National Cyber Action Plan with Urgent Call to Action](https://www.infosecurity-magazine.com/news/government-unveils-national-cyber/)
-**Priority 48** · Infosecurity Magazine · UK relevant · _Ransomware, Finance, Public sector_
+### 6. [Millets listed by N0n ransomware](https://www.ransomware.live/id/TWlsbGV0c0BOMG4=)
+**Priority 70** · ransomware.live · UK relevant · _Ransomware, Retail, Agriculture and Food Production_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
 **Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
 
-**Enrich next:** Sector (Finance, Public sector) → tag every client in that sector and send them a short heads-up
+**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 6. [CVE-2026-145717: F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-145717)
-**Priority 45** · CISA KEV · KEV · _Exploited vuln_
+### 7. [Kingfisher plc listed by N0n ransomware](https://www.ransomware.live/id/S2luZ2Zpc2hlciBwbGNATjBu)
+**Priority 70** · ransomware.live · UK relevant · _Ransomware, Retail, Retail & E-Commerce_
 
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-12): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
 
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 7. [CVE-2026-144435: F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-144435)
-**Priority 45** · CISA KEV · KEV · _Exploited vuln_
+### 8. [HSBC Holdings plc listed by N0n ransomware](https://www.ransomware.live/id/SFNCQyBIb2xkaW5ncyBwbGNATjBu)
+**Priority 70** · ransomware.live · UK relevant · _Ransomware, Finance, Financial Services_
 
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-23): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
 
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
-
-### 8. [CVE-2026-131530: Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-131530)
-**Priority 45** · CISA KEV · KEV · _Exploited vuln_
-
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
-
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-12): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
-
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
 ## Client request RFI-002: PHP2Shell: critical PHP flaws (CVE-2026-109618, CVE-2026-109619) (Client B)
 
@@ -108,28 +108,28 @@ _TLP:CLEAR · generated 19:05 UK time · last 36 hours_
 
 ## Daily knowledge pack
 
-### Lesson 343: .uk domains, Nominet and WHOIS
+### Lesson 344: Passive DNS and certificate transparency
 
-Nominet runs the .uk domain registry. WHOIS shows registration data such as registrar, creation date and name servers. Since GDPR most personal details are hidden, but creation date, registrar and name servers are still very useful.
+Passive DNS is a history of which domains pointed to which IPs over time. Certificate transparency (crt.sh) logs every public TLS certificate issued. Together they let you pivot: from one bad domain to the IP, to other domains on that IP, to certificates with similar names.
 
-> **Think of it like this:** WHOIS is the land registry for domains: you may not see the owner's name, but you see when the plot was bought and who sold it.
+> **Think of it like this:** Like checking who else has lived at a suspect's address over the years, and who else ordered the same custom number plate.
 
-**UK angle:** A lookalike .co.uk domain registered yesterday that imitates a client's brand is a strong phishing signal. New domain + brand name = high priority.
+**UK angle:** Search crt.sh for your clients' brand names (for example %clientname%) to find lookalike sites issued certificates, often before a phishing campaign starts.
 
-**Enrichment tip:** Add 'domain age in days' to every domain indicator. Domains under 30 days old deserve extra suspicion.
+**Enrichment tip:** A pivot is only useful with a limit. Record why each pivot is linked (same IP, same certificate, same registrar) and stop after two or three hops.
 
-**Try it today:** Run a WHOIS lookup on any .co.uk domain and find its creation date and registrar.
+**Try it today:** Search crt.sh for a UK brand name and see which subdomains and lookalikes appear.
 
-**Quiz:** Why is domain age a useful enrichment field?  
-_Answer:_ Newly registered domains are much more likely to be used for phishing or malware.
+**Quiz:** What is 'pivoting' in threat intel?  
+_Answer:_ Using one known indicator to discover related indicators, for example from a domain to its IP to other domains on that IP.
 
-**Word of the day: Leak site** · A website where ransomware gangs name victims and publish stolen data to pressure them into paying.
+**Word of the day: MFA** · Multi-Factor Authentication. Proving who you are with more than a password, such as an app prompt.
 
 ### Review (spaced repetition)
 
-- **IPs, ASNs and RIPE** (1d ago): Which regional registry covers UK IP addresses? _Answer: RIPE NCC._
-- **Priority Intelligence Requirements (PIRs)** (3d ago): Why do PIRs make enrichment faster? _Answer: They tell you which context matters, so you only enrich what answers the client's questions._
-- **The Admiralty Code: grading sources** (7d ago): In the grade 'B2', what does the B describe and what does the 2 describe? _Answer: B is source reliability (usually reliable). 2 is information credibility (probably true)._
+- **.uk domains, Nominet and WHOIS** (1d ago): Why is domain age a useful enrichment field? _Answer: Newly registered domains are much more likely to be used for phishing or malware._
+- **Companies House as an enrichment source** (3d ago): What does a SIC code tell you about a company? _Answer: Its industry or type of business activity._
+- **Traffic Light Protocol (TLP 2.0)** (7d ago): Which TLP label means 'share with anyone, publicly'? _Answer: TLP:CLEAR._
 
 ### Enrichment drill: Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET
 
