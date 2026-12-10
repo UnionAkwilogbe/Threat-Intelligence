@@ -1,19 +1,19 @@
 # Threat Intel Field Brief: Thursday 10 December 2026
 
-_TLP:CLEAR · generated 09:22 UK time · last 36 hours_
+_TLP:CLEAR · generated 20:59 UK time · last 36 hours_
 
 ## Your morning in 30 seconds
 
-- Read first: Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET (priority 97).
-- 10 vulnerabilities added to CISA KEV this week. Check clients run none of them.
-- 16 UK organisations named on ransomware leak sites (sectors: Agriculture and Food Production, Financial Services, Other, Professional Services).
+- Read first: Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET (priority 100).
+- 14 vulnerabilities added to CISA KEV this week, 1 linked to ransomware. Check clients run none of them.
+- 16 UK organisations named on ransomware leak sites (sectors: Agriculture and Food Production, Financial Services, Professional Services, Retail & E-Commerce).
 - 5 stories with strong UK relevance.
 - 1 botnet C2 servers tracked on UK networks. Block and hunt for them.
 
 ## Top 8 for your UK clients
 
 ### 1. [Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET](https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet)
-**Priority 97** · NCSC UK · KEV · EPSS 9% · UK relevant · _Exploited vuln_
+**Priority 100** · NCSC UK · KEV · EPSS 99% · UK relevant · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
@@ -21,8 +21,8 @@ _TLP:CLEAR · generated 09:22 UK time · last 36 hours_
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 2. [Muras Baker Jones Limited listed by spacebears ransomware](https://www.ransomware.live/id/TXVyYXMgQmFrZXIgSm9uZXMgTGltaXRlZEBzcGFjZWJlYXJz)
-**Priority 75** · ransomware.live · UK relevant · _Ransomware, Finance, Retail & E-Commerce_
+### 2. [Global Aviation Training Services (ATS) Limited listed by aurora ransomware](https://www.ransomware.live/id/R2xvYmFsIEF2aWF0aW9uIFRyYWluaW5nIFNlcnZpY2VzIChBVFMpIExpbWl0ZWRAYXVyb3Jh)
+**Priority 75** · ransomware.live · UK relevant · _Ransomware, Education, Transport / Logistics_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -30,8 +30,17 @@ _TLP:CLEAR · generated 09:22 UK time · last 36 hours_
 
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 3. [Wickes listed by N0n ransomware](https://www.ransomware.live/id/V2lja2VzQE4wbg==)
-**Priority 70** · ransomware.live · UK relevant · _Ransomware, Retail, Retail & E-Commerce_
+### 3. [NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)](https://isc.sans.edu/diary/rss/33600)
+**Priority 73** · SANS Internet Storm Center · KEV · EPSS 99% · _Exploited vuln_
+
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+
+**Do this:** On CISA KEV: patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+
+### 4. [Muras Baker Jones Limited listed by spacebears ransomware](https://www.ransomware.live/id/TXVyYXMgQmFrZXIgSm9uZXMgTGltaXRlZEBzcGFjZWJlYXJz)
+**Priority 70** · ransomware.live · UK relevant · _Ransomware, Finance, Retail & E-Commerce_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -39,8 +48,8 @@ _TLP:CLEAR · generated 09:22 UK time · last 36 hours_
 
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 4. [Ted Baker listed by N0n ransomware](https://www.ransomware.live/id/VGVkIEJha2VyQE4wbg==)
-**Priority 70** · ransomware.live · UK relevant · _Ransomware, Retail, Retail & E-Commerce_
+### 5. [Regus listed by takahashi ransomware](https://www.ransomware.live/id/UmVndXNAdGFrYWhhc2hp)
+**Priority 66** · ransomware.live · UK relevant · _Ransomware, Professional Services_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -48,41 +57,32 @@ _TLP:CLEAR · generated 09:22 UK time · last 36 hours_
 
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 5. [SportsShoes.com Group Limited listed by N0n ransomware](https://www.ransomware.live/id/U3BvcnRzU2hvZXMuY29tIEdyb3VwIExpbWl0ZWRATjBu)
-**Priority 70** · ransomware.live · UK relevant · _Ransomware, Retail, Retail & E-Commerce_
+### 6. [Wickes listed by N0n ransomware](https://www.ransomware.live/id/V2lja2VzQE4wbg==)
+**Priority 65** · ransomware.live · UK relevant · _Ransomware, Retail, Retail & E-Commerce_
+
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+
+**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+
+### 7. [Ted Baker listed by N0n ransomware](https://www.ransomware.live/id/VGVkIEJha2VyQE4wbg==)
+**Priority 65** · ransomware.live · UK relevant · _Ransomware, Retail, Retail & E-Commerce_
+
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+
+**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+
+### 8. [SportsShoes.com Group Limited listed by N0n ransomware](https://www.ransomware.live/id/U3BvcnRzU2hvZXMuY29tIEdyb3VwIExpbWl0ZWRATjBu)
+**Priority 65** · ransomware.live · UK relevant · _Ransomware, Retail, Retail & E-Commerce_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
 **Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
 
 **Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
-
-### 6. [Millets listed by N0n ransomware](https://www.ransomware.live/id/TWlsbGV0c0BOMG4=)
-**Priority 70** · ransomware.live · UK relevant · _Ransomware, Retail, Agriculture and Food Production_
-
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
-
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
-
-**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
-
-### 7. [Kingfisher plc listed by N0n ransomware](https://www.ransomware.live/id/S2luZ2Zpc2hlciBwbGNATjBu)
-**Priority 70** · ransomware.live · UK relevant · _Ransomware, Retail, Retail & E-Commerce_
-
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
-
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
-
-**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
-
-### 8. [HSBC Holdings plc listed by N0n ransomware](https://www.ransomware.live/id/SFNCQyBIb2xkaW5ncyBwbGNATjBu)
-**Priority 70** · ransomware.live · UK relevant · _Ransomware, Finance, Financial Services_
-
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
-
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
-
-**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
 ## Client request RFI-002: PHP2Shell: critical PHP flaws (CVE-2026-109618, CVE-2026-109619) (Client B)
 
