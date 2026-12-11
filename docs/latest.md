@@ -1,19 +1,28 @@
-# Threat Intel Field Brief: Thursday 10 December 2026
+# Threat Intel Field Brief: Friday 11 December 2026
 
-_TLP:CLEAR · generated 20:59 UK time · last 36 hours_
+_TLP:CLEAR · generated 10:34 UK time · last 36 hours_
 
 ## Your morning in 30 seconds
 
-- Read first: Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET (priority 100).
-- 14 vulnerabilities added to CISA KEV this week, 1 linked to ransomware. Check clients run none of them.
-- 16 UK organisations named on ransomware leak sites (sectors: Agriculture and Food Production, Financial Services, Professional Services, Retail & E-Commerce).
-- 5 stories with strong UK relevance.
+- Read first: Fnatic listed by TheCabal ransomware (priority 71).
+- 11 vulnerabilities added to CISA KEV this week, 1 linked to ransomware. Check clients run none of them.
+- 4 UK organisations named on ransomware leak sites (sectors: Professional Services, Retail & E-Commerce, Technology, Transportation).
+- 1 stories with strong UK relevance.
 - 1 botnet C2 servers tracked on UK networks. Block and hunt for them.
 
 ## Top 8 for your UK clients
 
-### 1. [Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET](https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet)
-**Priority 100** · NCSC UK · KEV · EPSS 99% · UK relevant · _Exploited vuln_
+### 1. [Fnatic listed by TheCabal ransomware](https://www.ransomware.live/id/Rm5hdGljQFRoZUNhYmFs)
+**Priority 71** · ransomware.live · UK relevant · _Ransomware, Technology_
+
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+
+**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+
+### 2. [Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html)
+**Priority 71** · The Hacker News · KEV · EPSS 99% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
@@ -21,8 +30,8 @@ _TLP:CLEAR · generated 20:59 UK time · last 36 hours_
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 2. [Global Aviation Training Services (ATS) Limited listed by aurora ransomware](https://www.ransomware.live/id/R2xvYmFsIEF2aWF0aW9uIFRyYWluaW5nIFNlcnZpY2VzIChBVFMpIExpbWl0ZWRAYXVyb3Jh)
-**Priority 75** · ransomware.live · UK relevant · _Ransomware, Education, Transport / Logistics_
+### 3. [Global Aviation Training Services (ATS) Limited listed by aurora ransomware](https://www.ransomware.live/id/R2xvYmFsIEF2aWF0aW9uIFRyYWluaW5nIFNlcnZpY2VzIChBVFMpIExpbWl0ZWRAYXVyb3Jh)
+**Priority 70** · ransomware.live · UK relevant · _Ransomware, Education, Transport / Logistics_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -30,8 +39,8 @@ _TLP:CLEAR · generated 20:59 UK time · last 36 hours_
 
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 3. [NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)](https://isc.sans.edu/diary/rss/33600)
-**Priority 73** · SANS Internet Storm Center · KEV · EPSS 99% · _Exploited vuln_
+### 4. [NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)](https://isc.sans.edu/diary/rss/33600)
+**Priority 65** · SANS Internet Storm Center · KEV · EPSS 99% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
@@ -39,8 +48,8 @@ _TLP:CLEAR · generated 20:59 UK time · last 36 hours_
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 4. [Muras Baker Jones Limited listed by spacebears ransomware](https://www.ransomware.live/id/TXVyYXMgQmFrZXIgSm9uZXMgTGltaXRlZEBzcGFjZWJlYXJz)
-**Priority 70** · ransomware.live · UK relevant · _Ransomware, Finance, Retail & E-Commerce_
+### 5. [Muras Baker Jones Limited listed by spacebears ransomware](https://www.ransomware.live/id/TXVyYXMgQmFrZXIgSm9uZXMgTGltaXRlZEBzcGFjZWJlYXJz)
+**Priority 65** · ransomware.live · UK relevant · _Ransomware, Finance, Retail & E-Commerce_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -48,8 +57,8 @@ _TLP:CLEAR · generated 20:59 UK time · last 36 hours_
 
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 5. [Regus listed by takahashi ransomware](https://www.ransomware.live/id/UmVndXNAdGFrYWhhc2hp)
-**Priority 66** · ransomware.live · UK relevant · _Ransomware, Professional Services_
+### 6. [Regus listed by takahashi ransomware](https://www.ransomware.live/id/UmVndXNAdGFrYWhhc2hp)
+**Priority 61** · ransomware.live · UK relevant · _Ransomware, Professional Services_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -57,32 +66,23 @@ _TLP:CLEAR · generated 20:59 UK time · last 36 hours_
 
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 6. [Wickes listed by N0n ransomware](https://www.ransomware.live/id/V2lja2VzQE4wbg==)
-**Priority 65** · ransomware.live · UK relevant · _Ransomware, Retail, Retail & E-Commerce_
+### 7. [Fortinet warns of critical FortiManager flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/)
+**Priority 54** · BleepingComputer · KEV · EPSS 1% · _Exploited vuln_
 
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+**Do this:** On CISA KEV: patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
 
-**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 7. [Ted Baker listed by N0n ransomware](https://www.ransomware.live/id/VGVkIEJha2VyQE4wbg==)
-**Priority 65** · ransomware.live · UK relevant · _Ransomware, Retail, Retail & E-Commerce_
+### 8. [Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls](https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html)
+**Priority 48** · The Hacker News · KEV · EPSS 0% · _Exploited vuln_
 
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+**Do this:** On CISA KEV: patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
 
-**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
-
-### 8. [SportsShoes.com Group Limited listed by N0n ransomware](https://www.ransomware.live/id/U3BvcnRzU2hvZXMuY29tIEdyb3VwIExpbWl0ZWRATjBu)
-**Priority 65** · ransomware.live · UK relevant · _Ransomware, Retail, Retail & E-Commerce_
-
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
-
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
-
-**Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
 ## Client request RFI-002: PHP2Shell: critical PHP flaws (CVE-2026-109618, CVE-2026-109619) (Client B)
 
@@ -108,36 +108,36 @@ _TLP:CLEAR · generated 20:59 UK time · last 36 hours_
 
 ## Daily knowledge pack
 
-### Lesson 344: Passive DNS and certificate transparency
+### Lesson 345: IOC vs IOA vs TTP
 
-Passive DNS is a history of which domains pointed to which IPs over time. Certificate transparency (crt.sh) logs every public TLS certificate issued. Together they let you pivot: from one bad domain to the IP, to other domains on that IP, to certificates with similar names.
+An IOC (indicator of compromise) is evidence something bad happened: a hash, IP or domain. An IOA (indicator of attack) is behaviour showing an attack in progress, like PowerShell downloading a file and disabling antivirus. TTPs are the attacker's habits described in general terms.
 
-> **Think of it like this:** Like checking who else has lived at a suspect's address over the years, and who else ordered the same custom number plate.
+> **Think of it like this:** IOC = fingerprints left at the scene. IOA = someone seen trying door handles right now. TTP = 'this gang always comes in through the back garden'.
 
-**UK angle:** Search crt.sh for your clients' brand names (for example %clientname%) to find lookalike sites issued certificates, often before a phishing campaign starts.
+**UK angle:** Most free feeds give IOCs. Clients with a SIEM or EDR get more value if you translate IOCs into IOAs and detection ideas.
 
-**Enrichment tip:** A pivot is only useful with a limit. Record why each pivot is linked (same IP, same certificate, same registrar) and stop after two or three hops.
+**Enrichment tip:** For every IOC batch, add one line: 'what behaviour would we see if this hit us?' That turns IOCs into IOAs.
 
-**Try it today:** Search crt.sh for a UK brand name and see which subdomains and lookalikes appear.
+**Try it today:** Take one malware family from today's ThreatFox list and search for its common behaviour.
 
-**Quiz:** What is 'pivoting' in threat intel?  
-_Answer:_ Using one known indicator to discover related indicators, for example from a domain to its IP to other domains on that IP.
+**Quiz:** Is 'a new admin account created at 3am followed by backup deletion' an IOC or an IOA?  
+_Answer:_ An IOA. It is suspicious behaviour, not a static artefact.
 
-**Word of the day: MFA** · Multi-Factor Authentication. Proving who you are with more than a password, such as an app prompt.
+**Word of the day: MISP** · Free, open source platform for storing, enriching and sharing threat intel.
 
 ### Review (spaced repetition)
 
-- **.uk domains, Nominet and WHOIS** (1d ago): Why is domain age a useful enrichment field? _Answer: Newly registered domains are much more likely to be used for phishing or malware._
-- **Companies House as an enrichment source** (3d ago): What does a SIC code tell you about a company? _Answer: Its industry or type of business activity._
-- **Traffic Light Protocol (TLP 2.0)** (7d ago): Which TLP label means 'share with anyone, publicly'? _Answer: TLP:CLEAR._
+- **Passive DNS and certificate transparency** (1d ago): What is 'pivoting' in threat intel? _Answer: Using one known indicator to discover related indicators, for example from a domain to its IP to other domains on that IP._
+- **IPs, ASNs and RIPE** (3d ago): Which regional registry covers UK IP addresses? _Answer: RIPE NCC._
+- **The PHIA probability yardstick** (7d ago): Which yardstick term covers roughly 55-75%? _Answer: Likely (or probable)._
 
-### Enrichment drill: Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET
+### Enrichment drill: Fnatic listed by TheCabal ransomware
 
-1. Open nvd.nist.gov/vuln/detail/CVE-2026-142748. Note the CVSS score and affected product.
-2. Check CVE-2026-142748 on the CISA KEV list and its EPSS score at first.org/epss. Severity vs likelihood vs reality?
-3. Find the vendor's own advisory. Is there a patch or only a workaround?
-4. Search Shodan or Censys for the product with country:GB. How exposed is the UK?
-5. Write a BLUF: which clients, what action, by when (Cyber Essentials allows 14 days, KEV says sooner).
+1. Search Companies House for 'Fnatic'. Note its SIC code, size and registered region.
+2. Look up TheCabal on ransomware.live. How many UK victims has it listed this year?
+3. Search 'TheCabal initial access' to find how they usually break in (ATT&CK tactic TA0001).
+4. Which of your clients share this sector or region? Write a two-line BLUF heads-up for them.
+5. Grade your sources with the Admiralty Code, for example C3 for a leak-site claim.
 
 ---
 Sources healthy: 14/17 (failed: ICO enforcement (UK regulator), URLhaus, ThreatFox)
