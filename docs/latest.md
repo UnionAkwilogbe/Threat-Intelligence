@@ -1,36 +1,17 @@
-# Threat Intel Field Brief: Saturday 12 December 2026
+# Threat Intel Field Brief: Sunday 13 December 2026
 
-_TLP:CLEAR · generated 20:51 UK time · last 36 hours_
+_TLP:CLEAR · generated 20:01 UK time · last 36 hours_
 
 ## Your morning in 30 seconds
 
-- Read first: Directions Group listed by interlock ransomware (priority 71).
+- Read first: CVE-2026-142748: Microsoft .NET Framework Code Injection Vulnerability (priority 65).
 - 12 vulnerabilities added to CISA KEV this week, 1 linked to ransomware. Check clients run none of them.
-- 5 UK organisations named on ransomware leak sites (sectors: Healthcare, Professional Services, Retail & E-Commerce).
-- 4 stories with strong UK relevance.
+- 1 UK organisations named on ransomware leak sites (sectors: Professional Services).
 - 1 botnet C2 servers tracked on UK networks. Block and hunt for them.
 
 ## Top 8 for your UK clients
 
-### 1. [Directions Group listed by interlock ransomware](https://www.ransomware.live/id/RGlyZWN0aW9ucyBHcm91cEBpbnRlcmxvY2s=)
-**Priority 71** · ransomware.live · UK relevant · _Ransomware, Professional Services_
-
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
-
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
-
-**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
-
-### 2. [redbridgedta.com listed by Scarlettgroup ransomware](https://www.ransomware.live/id/cmVkYnJpZGdlZHRhLmNvbUBTY2FybGV0dGdyb3Vw)
-**Priority 66** · ransomware.live · UK relevant · _Ransomware, Finance, Professional Services_
-
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
-
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
-
-**Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
-
-### 3. [CVE-2026-142748: Microsoft .NET Framework Code Injection Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-142748)
+### 1. [CVE-2026-142748: Microsoft .NET Framework Code Injection Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-142748)
 **Priority 65** · CISA KEV · KEV · EPSS 100% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
@@ -39,25 +20,7 @@ _TLP:CLEAR · generated 20:51 UK time · last 36 hours_
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 4. [Trident Wines listed by Dark Project ransomware](https://www.ransomware.live/id/VHJpZGVudCBXaW5lc0BEYXJrIFByb2plY3Q=)
-**Priority 61** · ransomware.live · UK relevant · _Ransomware, Finance, Retail & E-Commerce_
-
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
-
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
-
-**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
-
-### 5. [Attention Plus Care listed by thegentlemen ransomware](https://www.ransomware.live/id/QXR0ZW50aW9uIFBsdXMgQ2FyZUB0aGVnZW50bGVtZW4=)
-**Priority 61** · ransomware.live · UK relevant · _Ransomware, Finance, Healthcare_
-
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
-
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
-
-**Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
-
-### 6. [contractlandstaff listed by iah6477 ransomware](https://www.ransomware.live/id/Y29udHJhY3RsYW5kc3RhZmZAaWFoNjQ3Nw==)
+### 2. [Directions Group listed by interlock ransomware](https://www.ransomware.live/id/RGlyZWN0aW9ucyBHcm91cEBpbnRlcmxvY2s=)
 **Priority 61** · ransomware.live · UK relevant · _Ransomware, Professional Services_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
@@ -66,7 +29,7 @@ _TLP:CLEAR · generated 20:51 UK time · last 36 hours_
 
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 7. [CVE-2026-105519: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-105519)
+### 3. [CVE-2026-105519: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-105519)
 **Priority 46** · CISA KEV · KEV · EPSS 55% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
@@ -75,12 +38,48 @@ _TLP:CLEAR · generated 20:51 UK time · last 36 hours_
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 8. [Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html)
-**Priority 44** · The Hacker News · KEV · EPSS 5% · _Exploited vuln, Malware_
+### 4. [CVE-2026-145693: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-145693)
+**Priority 40** · CISA KEV · KEV · EPSS 24% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
-**Do this:** On CISA KEV: patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+**Do this:** On CISA KEV (US federal patch deadline 2026-12-10): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+
+### 5. [CVE-2026-136858: JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-136858)
+**Priority 37** · CISA KEV · KEV · EPSS 11% · _Exploited vuln, Fraud / Scam_
+
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+
+**Do this:** On CISA KEV (US federal patch deadline 2026-12-13): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+
+### 6. [CVE-2026-145717: F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-145717)
+**Priority 37** · CISA KEV · KEV · EPSS 12% · _Exploited vuln_
+
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+
+**Do this:** On CISA KEV (US federal patch deadline 2026-12-12): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+
+### 7. [CVE-2026-131530: Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-131530)
+**Priority 37** · CISA KEV · KEV · EPSS 10% · _Exploited vuln_
+
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+
+**Do this:** On CISA KEV (US federal patch deadline 2026-12-12): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+
+### 8. [CVE-2026-140097: Vite Improper Encoding or Escaping of Output Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-140097)
+**Priority 36** · CISA KEV · KEV · EPSS 4% · _Exploited vuln_
+
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+
+**Do this:** On CISA KEV (US federal patch deadline 2026-12-14): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
@@ -108,36 +107,36 @@ _TLP:CLEAR · generated 20:51 UK time · last 36 hours_
 
 ## Daily knowledge pack
 
-### Lesson 346: MITRE ATT&CK in five minutes
+### Lesson 347: The Diamond Model
 
-ATT&CK is a free catalogue of attacker behaviour. Tactics are the attacker's goal (why), for example Initial Access. Techniques are how they achieve it, for example T1566 Phishing. Each technique has an ID, examples and detection advice.
+The Diamond Model describes every intrusion with four corners: Adversary (who), Capability (their tools), Infrastructure (servers, domains) and Victim (who was hit). If you know one corner, you can pivot to the others.
 
-> **Think of it like this:** A recipe book for attacks: tactics are chapters (starters, mains), techniques are individual recipes.
+> **Think of it like this:** A crime scene board: suspect, weapon, getaway car, victim, with string between them.
 
-**UK angle:** NCSC and Five Eyes joint advisories list ATT&CK IDs. Mapping them to a client's detections shows gaps in language their technical team understands.
+**UK angle:** For a UK ransomware victim: Victim from the leak site, Adversary = the gang, Capability = their ransomware, Infrastructure = their C2 and leak site. Each corner is an enrichment job.
 
-**Enrichment tip:** When a story has no ATT&CK IDs, add them yourself: phishing email = T1566, valid stolen accounts = T1078, ransomware encryption = T1486.
+**Enrichment tip:** Organise enrichment notes under the four corners. It shows at a glance which corner you know least about.
 
-**Try it today:** Look up T1486 on attack.mitre.org and read the detection section.
+**Try it today:** Fill in a diamond for one ransomware entry in today's brief. Which corners are empty?
 
-**Quiz:** What is the difference between a tactic and a technique?  
-_Answer:_ A tactic is the goal (why). A technique is the method used to reach it (how).
+**Quiz:** Name the four corners of the Diamond Model.  
+_Answer:_ Adversary, Capability, Infrastructure, Victim.
 
-**Word of the day: Passive DNS** · A historical record of which domains pointed to which IP addresses over time.
+**Word of the day: Phishing** · Tricking people with fake messages into giving up passwords, money or access.
 
 ### Review (spaced repetition)
 
-- **IOC vs IOA vs TTP** (1d ago): Is 'a new admin account created at 3am followed by backup deletion' an IOC or an IOA? _Answer: An IOA. It is suspicious behaviour, not a static artefact._
-- **.uk domains, Nominet and WHOIS** (3d ago): Why is domain age a useful enrichment field? _Answer: Newly registered domains are much more likely to be used for phishing or malware._
-- **The intelligence cycle** (7d ago): Which two stages of the cycle are most often skipped? _Answer: Direction (setting requirements) and Feedback._
+- **MITRE ATT&CK in five minutes** (1d ago): What is the difference between a tactic and a technique? _Answer: A tactic is the goal (why). A technique is the method used to reach it (how)._
+- **Passive DNS and certificate transparency** (3d ago): What is 'pivoting' in threat intel? _Answer: Using one known indicator to discover related indicators, for example from a domain to its IP to other domains on that IP._
+- **Priority Intelligence Requirements (PIRs)** (7d ago): Why do PIRs make enrichment faster? _Answer: They tell you which context matters, so you only enrich what answers the client's questions._
 
-### Enrichment drill: Directions Group listed by interlock ransomware
+### Enrichment drill: CVE-2026-142748: Microsoft .NET Framework Code Injection Vulnerability
 
-1. Search Companies House for 'Directions Group'. Note its SIC code, size and registered region.
-2. Look up interlock on ransomware.live. How many UK victims has it listed this year?
-3. Search 'interlock initial access' to find how they usually break in (ATT&CK tactic TA0001).
-4. Which of your clients share this sector or region? Write a two-line BLUF heads-up for them.
-5. Grade your sources with the Admiralty Code, for example C3 for a leak-site claim.
+1. Open nvd.nist.gov/vuln/detail/CVE-2026-142748. Note the CVSS score and affected product.
+2. Check CVE-2026-142748 on the CISA KEV list and its EPSS score at first.org/epss. Severity vs likelihood vs reality?
+3. Find the vendor's own advisory. Is there a patch or only a workaround?
+4. Search Shodan or Censys for the product with country:GB. How exposed is the UK?
+5. Write a BLUF: which clients, what action, by when (Cyber Essentials allows 14 days, KEV says sooner).
 
 ---
 Sources healthy: 14/17 (failed: ICO enforcement (UK regulator), URLhaus, ThreatFox)
