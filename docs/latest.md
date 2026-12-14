@@ -1,22 +1,23 @@
-# Threat Intel Field Brief: Sunday 13 December 2026
+# Threat Intel Field Brief: Monday 14 December 2026
 
-_TLP:CLEAR · generated 20:01 UK time · last 36 hours_
+_TLP:CLEAR · generated 12:12 UK time · last 72 hours_
 
 ## Your morning in 30 seconds
 
-- Read first: CVE-2026-142748: Microsoft .NET Framework Code Injection Vulnerability (priority 65).
-- 12 vulnerabilities added to CISA KEV this week, 1 linked to ransomware. Check clients run none of them.
-- 1 UK organisations named on ransomware leak sites (sectors: Professional Services).
+- Read first: Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers (priority 73).
+- 11 vulnerabilities added to CISA KEV this week, 1 linked to ransomware. Check clients run none of them.
+- 3 UK organisations named on ransomware leak sites (sectors: Professional Services, Retail & E-Commerce).
+- 5 stories with strong UK relevance.
 - 1 botnet C2 servers tracked on UK networks. Block and hunt for them.
 
 ## Top 8 for your UK clients
 
-### 1. [CVE-2026-142748: Microsoft .NET Framework Code Injection Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-142748)
-**Priority 65** · CISA KEV · KEV · EPSS 100% · _Exploited vuln_
+### 1. [Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers](https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html)
+**Priority 73** · The Hacker News · KEV · EPSS 100% · _Data breach, Exploited vuln_
 
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+**In plain English:** Private data got out. Stolen data is later reused for scams and account takeover.
 
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-12): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+**Do this:** On CISA KEV: patch or mitigate for UK clients now, do not wait. Check if client staff email domains appear in the leak (Have I Been Pwned domain search).
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
@@ -29,7 +30,34 @@ _TLP:CLEAR · generated 20:01 UK time · last 36 hours_
 
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 3. [CVE-2026-105519: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-105519)
+### 3. [Trident Wines listed by Dark Project ransomware](https://www.ransomware.live/id/VHJpZGVudCBXaW5lc0BEYXJrIFByb2plY3Q=)
+**Priority 56** · ransomware.live · UK relevant · _Ransomware, Finance, Retail & E-Commerce_
+
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+
+**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+
+### 4. [contractlandstaff listed by iah6477 ransomware](https://www.ransomware.live/id/Y29udHJhY3RsYW5kc3RhZmZAaWFoNjQ3Nw==)
+**Priority 56** · ransomware.live · UK relevant · _Ransomware, Professional Services_
+
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+
+**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+
+### 5. [Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex](https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html)
+**Priority 54** · The Hacker News · KEV · EPSS 4% · _Exploited vuln, Malware_
+
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+
+**Do this:** On CISA KEV: patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+
+### 6. [CVE-2026-105519: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-105519)
 **Priority 46** · CISA KEV · KEV · EPSS 55% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
@@ -38,50 +66,23 @@ _TLP:CLEAR · generated 20:01 UK time · last 36 hours_
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 4. [CVE-2026-145693: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-145693)
-**Priority 40** · CISA KEV · KEV · EPSS 24% · _Exploited vuln_
+### 7. [UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit](https://therecord.media/uk-blames-fsb-for-energy-cyberattack)
+**Priority 41** · The Record · UK relevant · _Nation-state / APT, Energy / Utilities_
 
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+**In plain English:** Government-backed hackers, usually after secrets, access, or disruption rather than quick cash.
 
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-10): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+**Do this:** Map the reported techniques to MITRE ATT&CK and check client detections cover them. Check if the NCSC has issued a joint advisory with indicators to hunt for.
 
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+**Enrich next:** Sector (Energy / Utilities) → tag every client in that sector and send them a short heads-up
 
-### 5. [CVE-2026-136858: JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-136858)
-**Priority 37** · CISA KEV · KEV · EPSS 11% · _Exploited vuln, Fraud / Scam_
+### 8. [UK Holds Largest Ever Cyber-Attack Exercise](https://www.infosecurity-magazine.com/news/uk-holds-largest-ever-cyberattack/)
+**Priority 38** · Infosecurity Magazine · UK relevant
 
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+**In plain English:** General security news worth knowing.
 
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-13): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+**Do this:** Skim it and note whether any client uses the vendor or product mentioned.
 
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
-
-### 6. [CVE-2026-145717: F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-145717)
-**Priority 37** · CISA KEV · KEV · EPSS 12% · _Exploited vuln_
-
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
-
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-12): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
-
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
-
-### 7. [CVE-2026-131530: Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-131530)
-**Priority 37** · CISA KEV · KEV · EPSS 10% · _Exploited vuln_
-
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
-
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-12): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
-
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
-
-### 8. [CVE-2026-140097: Vite Improper Encoding or Escaping of Output Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-140097)
-**Priority 36** · CISA KEV · KEV · EPSS 4% · _Exploited vuln_
-
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
-
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-14): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
-
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+**Enrich next:** Add a TLP label and an Admiralty rating (source reliability + credibility) before sharing
 
 ## Client request RFI-002: PHP2Shell: critical PHP flaws (CVE-2026-109618, CVE-2026-109619) (Client B)
 
@@ -107,30 +108,30 @@ _TLP:CLEAR · generated 20:01 UK time · last 36 hours_
 
 ## Daily knowledge pack
 
-### Lesson 347: The Diamond Model
+### Lesson 348: The Cyber Kill Chain
 
-The Diamond Model describes every intrusion with four corners: Adversary (who), Capability (their tools), Infrastructure (servers, domains) and Victim (who was hit). If you know one corner, you can pivot to the others.
+Lockheed Martin's Kill Chain splits an attack into seven stages: Reconnaissance, Weaponisation, Delivery, Exploitation, Installation, Command and Control, Actions on Objectives. Stopping any stage breaks the chain.
 
-> **Think of it like this:** A crime scene board: suspect, weapon, getaway car, victim, with string between them.
+> **Think of it like this:** Planning a burglary: case the house, get tools, approach, break the lock, move in, keep contact with the getaway driver, steal.
 
-**UK angle:** For a UK ransomware victim: Victim from the leak site, Adversary = the gang, Capability = their ransomware, Infrastructure = their C2 and leak site. Each corner is an enrichment job.
+**UK angle:** Great for explaining to UK client boards why a phishing email (Delivery) matters even if nobody clicked: it is a stage you already stopped.
 
-**Enrichment tip:** Organise enrichment notes under the four corners. It shows at a glance which corner you know least about.
+**Enrichment tip:** Tag each IOC with its kill chain stage. A C2 IP is stage 6, so a hit on it means the attacker is already inside.
 
-**Try it today:** Fill in a diamond for one ransomware entry in today's brief. Which corners are empty?
+**Try it today:** Place today's top story onto the kill chain. Which stage does it describe?
 
-**Quiz:** Name the four corners of the Diamond Model.  
-_Answer:_ Adversary, Capability, Infrastructure, Victim.
+**Quiz:** Which stage is a C2 (command and control) server?  
+_Answer:_ Stage 6, Command and Control.
 
-**Word of the day: Phishing** · Tricking people with fake messages into giving up passwords, money or access.
+**Word of the day: PIR** · Priority Intelligence Requirement. One of the key questions a client needs answered.
 
 ### Review (spaced repetition)
 
-- **MITRE ATT&CK in five minutes** (1d ago): What is the difference between a tactic and a technique? _Answer: A tactic is the goal (why). A technique is the method used to reach it (how)._
-- **Passive DNS and certificate transparency** (3d ago): What is 'pivoting' in threat intel? _Answer: Using one known indicator to discover related indicators, for example from a domain to its IP to other domains on that IP._
-- **Priority Intelligence Requirements (PIRs)** (7d ago): Why do PIRs make enrichment faster? _Answer: They tell you which context matters, so you only enrich what answers the client's questions._
+- **The Diamond Model** (1d ago): Name the four corners of the Diamond Model. _Answer: Adversary, Capability, Infrastructure, Victim._
+- **IOC vs IOA vs TTP** (3d ago): Is 'a new admin account created at 3am followed by backup deletion' an IOC or an IOA? _Answer: An IOA. It is suspicious behaviour, not a static artefact._
+- **Companies House as an enrichment source** (7d ago): What does a SIC code tell you about a company? _Answer: Its industry or type of business activity._
 
-### Enrichment drill: CVE-2026-142748: Microsoft .NET Framework Code Injection Vulnerability
+### Enrichment drill: Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers
 
 1. Open nvd.nist.gov/vuln/detail/CVE-2026-142748. Note the CVSS score and affected product.
 2. Check CVE-2026-142748 on the CISA KEV list and its EPSS score at first.org/epss. Severity vs likelihood vs reality?
