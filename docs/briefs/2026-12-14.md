@@ -1,19 +1,28 @@
 # Threat Intel Field Brief: Monday 14 December 2026
 
-_TLP:CLEAR · generated 12:12 UK time · last 72 hours_
+_TLP:CLEAR · generated 22:54 UK time · last 72 hours_
 
 ## Your morning in 30 seconds
 
-- Read first: Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers (priority 73).
+- Read first: IPLOCA listed by akira ransomware (priority 71).
 - 11 vulnerabilities added to CISA KEV this week, 1 linked to ransomware. Check clients run none of them.
-- 3 UK organisations named on ransomware leak sites (sectors: Professional Services, Retail & E-Commerce).
-- 5 stories with strong UK relevance.
+- 2 UK organisations named on ransomware leak sites (sectors: Professional Services, Technology).
+- 6 stories with strong UK relevance.
 - 1 botnet C2 servers tracked on UK networks. Block and hunt for them.
 
 ## Top 8 for your UK clients
 
-### 1. [Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers](https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html)
-**Priority 73** · The Hacker News · KEV · EPSS 100% · _Data breach, Exploited vuln_
+### 1. [IPLOCA listed by akira ransomware](https://www.ransomware.live/id/SVBMT0NBQGFraXJh)
+**Priority 71** · ransomware.live · UK relevant · _Ransomware, Finance, Technology_
+
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+
+**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+
+### 2. [Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers](https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html)
+**Priority 68** · The Hacker News · KEV · EPSS 100% · _Data breach, Exploited vuln_
 
 **In plain English:** Private data got out. Stolen data is later reused for scams and account takeover.
 
@@ -21,25 +30,16 @@ _TLP:CLEAR · generated 12:12 UK time · last 72 hours_
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 2. [Directions Group listed by interlock ransomware](https://www.ransomware.live/id/RGlyZWN0aW9ucyBHcm91cEBpbnRlcmxvY2s=)
-**Priority 61** · ransomware.live · UK relevant · _Ransomware, Professional Services_
+### 3. [UK Blames Russia's FSB For June Cyber-Attack on Energy Sector](https://www.infosecurity-magazine.com/news/uk-fsb-centre-16-energy-cyber/)
+**Priority 58** · Infosecurity Magazine · UK relevant · _Nation-state / APT, Energy / Utilities_
 
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+**In plain English:** Government-backed hackers, usually after secrets, access, or disruption rather than quick cash.
 
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+**Do this:** Map the reported techniques to MITRE ATT&CK and check client detections cover them. Check if the NCSC has issued a joint advisory with indicators to hunt for.
 
-**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+**Enrich next:** Sector (Energy / Utilities) → tag every client in that sector and send them a short heads-up
 
-### 3. [Trident Wines listed by Dark Project ransomware](https://www.ransomware.live/id/VHJpZGVudCBXaW5lc0BEYXJrIFByb2plY3Q=)
-**Priority 56** · ransomware.live · UK relevant · _Ransomware, Finance, Retail & E-Commerce_
-
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
-
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
-
-**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
-
-### 4. [contractlandstaff listed by iah6477 ransomware](https://www.ransomware.live/id/Y29udHJhY3RsYW5kc3RhZmZAaWFoNjQ3Nw==)
+### 4. [Directions Group listed by interlock ransomware](https://www.ransomware.live/id/RGlyZWN0aW9ucyBHcm91cEBpbnRlcmxvY2s=)
 **Priority 56** · ransomware.live · UK relevant · _Ransomware, Professional Services_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
@@ -49,7 +49,7 @@ _TLP:CLEAR · generated 12:12 UK time · last 72 hours_
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
 ### 5. [Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex](https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html)
-**Priority 54** · The Hacker News · KEV · EPSS 4% · _Exploited vuln, Malware_
+**Priority 52** · The Hacker News · KEV · EPSS 4% · _Exploited vuln, Malware_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
@@ -57,17 +57,8 @@ _TLP:CLEAR · generated 12:12 UK time · last 72 hours_
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 6. [CVE-2026-105519: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-105519)
-**Priority 46** · CISA KEV · KEV · EPSS 55% · _Exploited vuln_
-
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
-
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-13): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
-
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
-
-### 7. [UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit](https://therecord.media/uk-blames-fsb-for-energy-cyberattack)
-**Priority 41** · The Record · UK relevant · _Nation-state / APT, Energy / Utilities_
+### 6. [Russia accused of cyber attack on UK energy sector](https://www.computerweekly.com/news/366655771/Russia-accused-of-cyber-attack-on-UK-energy-sector)
+**Priority 48** · Computer Weekly Security · UK relevant · _Nation-state / APT, Energy / Utilities_
 
 **In plain English:** Government-backed hackers, usually after secrets, access, or disruption rather than quick cash.
 
@@ -75,14 +66,23 @@ _TLP:CLEAR · generated 12:12 UK time · last 72 hours_
 
 **Enrich next:** Sector (Energy / Utilities) → tag every client in that sector and send them a short heads-up
 
-### 8. [UK Holds Largest Ever Cyber-Attack Exercise](https://www.infosecurity-magazine.com/news/uk-holds-largest-ever-cyberattack/)
-**Priority 38** · Infosecurity Magazine · UK relevant
+### 7. [UK police support Akira ransomware takedown](https://www.computerweekly.com/news/366655935/UK-police-support-Akira-ransomware-takedown)
+**Priority 48** · Computer Weekly Security · UK relevant · _Ransomware, Public sector, Legal_
 
-**In plain English:** General security news worth knowing.
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
-**Do this:** Skim it and note whether any client uses the vendor or product mentioned.
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
 
-**Enrich next:** Add a TLP label and an Admiralty rating (source reliability + credibility) before sharing
+**Enrich next:** Sector (Public sector, Legal) → tag every client in that sector and send them a short heads-up
+
+### 8. [UK nuclear fusion agency pulls plug on Microsoft services after cyberattack](https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366)
+**Priority 48** · The Register Security · UK relevant · _Data breach, Energy / Utilities_
+
+**In plain English:** Private data got out. Stolen data is later reused for scams and account takeover.
+
+**Do this:** Check if client staff email domains appear in the leak (Have I Been Pwned domain search). Note the UK GDPR angle: serious breaches must be reported to the ICO within 72 hours.
+
+**Enrich next:** Sector (Energy / Utilities) → tag every client in that sector and send them a short heads-up
 
 ## Client request RFI-002: PHP2Shell: critical PHP flaws (CVE-2026-109618, CVE-2026-109619) (Client B)
 
@@ -131,13 +131,13 @@ _Answer:_ Stage 6, Command and Control.
 - **IOC vs IOA vs TTP** (3d ago): Is 'a new admin account created at 3am followed by backup deletion' an IOC or an IOA? _Answer: An IOA. It is suspicious behaviour, not a static artefact._
 - **Companies House as an enrichment source** (7d ago): What does a SIC code tell you about a company? _Answer: Its industry or type of business activity._
 
-### Enrichment drill: Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers
+### Enrichment drill: IPLOCA listed by akira ransomware
 
-1. Open nvd.nist.gov/vuln/detail/CVE-2026-142748. Note the CVSS score and affected product.
-2. Check CVE-2026-142748 on the CISA KEV list and its EPSS score at first.org/epss. Severity vs likelihood vs reality?
-3. Find the vendor's own advisory. Is there a patch or only a workaround?
-4. Search Shodan or Censys for the product with country:GB. How exposed is the UK?
-5. Write a BLUF: which clients, what action, by when (Cyber Essentials allows 14 days, KEV says sooner).
+1. Search Companies House for 'IPLOCA'. Note its SIC code, size and registered region.
+2. Look up akira on ransomware.live. How many UK victims has it listed this year?
+3. Search 'akira initial access' to find how they usually break in (ATT&CK tactic TA0001).
+4. Which of your clients share this sector or region? Write a two-line BLUF heads-up for them.
+5. Grade your sources with the Admiralty Code, for example C3 for a leak-site claim.
 
 ---
 Sources healthy: 14/17 (failed: ICO enforcement (UK regulator), URLhaus, ThreatFox)
