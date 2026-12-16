@@ -1,19 +1,19 @@
-# Threat Intel Field Brief: Monday 14 December 2026
+# Threat Intel Field Brief: Wednesday 16 December 2026
 
-_TLP:CLEAR · generated 22:54 UK time · last 72 hours_
+_TLP:CLEAR · generated 01:20 UK time · last 36 hours_
 
 ## Your morning in 30 seconds
 
-- Read first: IPLOCA listed by akira ransomware (priority 71).
-- 11 vulnerabilities added to CISA KEV this week, 1 linked to ransomware. Check clients run none of them.
-- 2 UK organisations named on ransomware leak sites (sectors: Professional Services, Technology).
-- 6 stories with strong UK relevance.
+- Read first: Western Water listed by play ransomware (priority 71).
+- 7 vulnerabilities added to CISA KEV this week. Check clients run none of them.
+- 2 UK organisations named on ransomware leak sites (sectors: Energy & Utilities, Technology).
+- 8 stories with strong UK relevance.
 - 1 botnet C2 servers tracked on UK networks. Block and hunt for them.
 
 ## Top 8 for your UK clients
 
-### 1. [IPLOCA listed by akira ransomware](https://www.ransomware.live/id/SVBMT0NBQGFraXJh)
-**Priority 71** · ransomware.live · UK relevant · _Ransomware, Finance, Technology_
+### 1. [Western Water listed by play ransomware](https://www.ransomware.live/id/V2VzdGVybiBXYXRlckBwbGF5)
+**Priority 71** · ransomware.live · UK relevant · _Ransomware, Energy & Utilities_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -21,35 +21,17 @@ _TLP:CLEAR · generated 22:54 UK time · last 72 hours_
 
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 2. [Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers](https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html)
-**Priority 68** · The Hacker News · KEV · EPSS 100% · _Data breach, Exploited vuln_
-
-**In plain English:** Private data got out. Stolen data is later reused for scams and account takeover.
-
-**Do this:** On CISA KEV: patch or mitigate for UK clients now, do not wait. Check if client staff email domains appear in the leak (Have I Been Pwned domain search).
-
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
-
-### 3. [UK Blames Russia's FSB For June Cyber-Attack on Energy Sector](https://www.infosecurity-magazine.com/news/uk-fsb-centre-16-energy-cyber/)
-**Priority 58** · Infosecurity Magazine · UK relevant · _Nation-state / APT, Energy / Utilities_
-
-**In plain English:** Government-backed hackers, usually after secrets, access, or disruption rather than quick cash.
-
-**Do this:** Map the reported techniques to MITRE ATT&CK and check client detections cover them. Check if the NCSC has issued a joint advisory with indicators to hunt for.
-
-**Enrich next:** Sector (Energy / Utilities) → tag every client in that sector and send them a short heads-up
-
-### 4. [Directions Group listed by interlock ransomware](https://www.ransomware.live/id/RGlyZWN0aW9ucyBHcm91cEBpbnRlcmxvY2s=)
-**Priority 56** · ransomware.live · UK relevant · _Ransomware, Professional Services_
+### 2. [pelotongroup.com listed by BrainCipher ransomware](https://www.ransomware.live/id/cGVsb3Rvbmdyb3VwLmNvbUBCcmFpbkNpcGhlcg==)
+**Priority 71** · ransomware.live · UK relevant · _Ransomware, Technology_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
 **Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
 
-**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+**Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
 
-### 5. [Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex](https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html)
-**Priority 52** · The Hacker News · KEV · EPSS 4% · _Exploited vuln, Malware_
+### 3. [Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets](https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858)
+**Priority 69** · The Register Security · KEV · EPSS 21% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
@@ -57,8 +39,35 @@ _TLP:CLEAR · generated 22:54 UK time · last 72 hours_
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 6. [Russia accused of cyber attack on UK energy sector](https://www.computerweekly.com/news/366655771/Russia-accused-of-cyber-attack-on-UK-energy-sector)
-**Priority 48** · Computer Weekly Security · UK relevant · _Nation-state / APT, Energy / Utilities_
+### 4. [Hackers automate NemesIIS exploitation with self-spreading malware](https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/)
+**Priority 68** · BleepingComputer · KEV · EPSS 100% · _Exploited vuln, Malware_
+
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+
+**Do this:** On CISA KEV: patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+
+### 5. [CVE-2026-105519: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-105519)
+**Priority 53** · CISA KEV · KEV · EPSS 88% · _Exploited vuln_
+
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+
+**Do this:** On CISA KEV (US federal patch deadline 2026-12-13): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+
+### 6. [CVE-2026-136858: JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-136858)
+**Priority 49** · CISA KEV · KEV · EPSS 68% · _Exploited vuln, Fraud / Scam_
+
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+
+**Do this:** On CISA KEV (US federal patch deadline 2026-12-13): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+
+### 7. [UK Blames Russia's FSB For June Cyber-Attack on Energy Sector](https://www.infosecurity-magazine.com/news/uk-fsb-centre-16-energy-cyber/)
+**Priority 48** · Infosecurity Magazine · UK relevant · _Nation-state / APT, Energy / Utilities_
 
 **In plain English:** Government-backed hackers, usually after secrets, access, or disruption rather than quick cash.
 
@@ -66,23 +75,14 @@ _TLP:CLEAR · generated 22:54 UK time · last 72 hours_
 
 **Enrich next:** Sector (Energy / Utilities) → tag every client in that sector and send them a short heads-up
 
-### 7. [UK police support Akira ransomware takedown](https://www.computerweekly.com/news/366655935/UK-police-support-Akira-ransomware-takedown)
-**Priority 48** · Computer Weekly Security · UK relevant · _Ransomware, Public sector, Legal_
+### 8. [CVE-2026-142119: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-142119)
+**Priority 41** · CISA KEV · KEV · EPSS 6% · _Exploited vuln_
 
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+**Do this:** On CISA KEV (US federal patch deadline 2026-12-18): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
 
-**Enrich next:** Sector (Public sector, Legal) → tag every client in that sector and send them a short heads-up
-
-### 8. [UK nuclear fusion agency pulls plug on Microsoft services after cyberattack](https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366)
-**Priority 48** · The Register Security · UK relevant · _Data breach, Energy / Utilities_
-
-**In plain English:** Private data got out. Stolen data is later reused for scams and account takeover.
-
-**Do this:** Check if client staff email domains appear in the leak (Have I Been Pwned domain search). Note the UK GDPR angle: serious breaches must be reported to the ICO within 72 hours.
-
-**Enrich next:** Sector (Energy / Utilities) → tag every client in that sector and send them a short heads-up
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
 ## Client request RFI-002: PHP2Shell: critical PHP flaws (CVE-2026-109618, CVE-2026-109619) (Client B)
 
@@ -108,34 +108,34 @@ _TLP:CLEAR · generated 22:54 UK time · last 72 hours_
 
 ## Daily knowledge pack
 
-### Lesson 348: The Cyber Kill Chain
+### Lesson 350: Indicators go stale: ageing and decay
 
-Lockheed Martin's Kill Chain splits an attack into seven stages: Reconnaissance, Weaponisation, Delivery, Exploitation, Installation, Command and Control, Actions on Objectives. Stopping any stage breaks the chain.
+IOCs lose value over time. An IP used for C2 today may be a clean cloud server next month. Hashes stay accurate forever but the attacker stops using them. Good intel records first-seen and last-seen dates and expires old indicators.
 
-> **Think of it like this:** Planning a burglary: case the house, get tools, approach, break the lock, move in, keep contact with the getaway driver, steal.
+> **Think of it like this:** Like milk: great today, questionable next week, harmful next month if you keep blocking with it.
 
-**UK angle:** Great for explaining to UK client boards why a phishing email (Delivery) matters even if nobody clicked: it is a stage you already stopped.
+**UK angle:** Blocking a stale IP that now belongs to a UK cloud or CDN provider can break a client's business apps and destroy trust in your feed.
 
-**Enrichment tip:** Tag each IOC with its kill chain stage. A C2 IP is stage 6, so a hit on it means the attacker is already inside.
+**Enrichment tip:** Add first_seen, last_seen and an expiry date to every IOC. A sensible default: IPs 30 days, domains 90 days, hashes much longer.
 
-**Try it today:** Place today's top story onto the kill chain. Which stage does it describe?
+**Try it today:** Check the last_online date on one Feodo C2 entry in today's brief. Would you still block it?
 
-**Quiz:** Which stage is a C2 (command and control) server?  
-_Answer:_ Stage 6, Command and Control.
+**Quiz:** Why should IP indicators expire faster than hashes?  
+_Answer:_ IPs get reassigned to new, often innocent, owners, while a hash always identifies the same file.
 
-**Word of the day: PIR** · Priority Intelligence Requirement. One of the key questions a client needs answered.
+**Word of the day: Ransomware** · Malware that encrypts or steals data and demands payment.
 
 ### Review (spaced repetition)
 
-- **The Diamond Model** (1d ago): Name the four corners of the Diamond Model. _Answer: Adversary, Capability, Infrastructure, Victim._
-- **IOC vs IOA vs TTP** (3d ago): Is 'a new admin account created at 3am followed by backup deletion' an IOC or an IOA? _Answer: An IOA. It is suspicious behaviour, not a static artefact._
-- **Companies House as an enrichment source** (7d ago): What does a SIC code tell you about a company? _Answer: Its industry or type of business activity._
+- **STIX, TAXII and MISP** (1d ago): Which one is the format and which is the transport: STIX or TAXII? _Answer: STIX is the format. TAXII is the transport._
+- **The Diamond Model** (3d ago): Name the four corners of the Diamond Model. _Answer: Adversary, Capability, Infrastructure, Victim._
+- **.uk domains, Nominet and WHOIS** (7d ago): Why is domain age a useful enrichment field? _Answer: Newly registered domains are much more likely to be used for phishing or malware._
 
-### Enrichment drill: IPLOCA listed by akira ransomware
+### Enrichment drill: Western Water listed by play ransomware
 
-1. Search Companies House for 'IPLOCA'. Note its SIC code, size and registered region.
-2. Look up akira on ransomware.live. How many UK victims has it listed this year?
-3. Search 'akira initial access' to find how they usually break in (ATT&CK tactic TA0001).
+1. Search Companies House for 'Western Water'. Note its SIC code, size and registered region.
+2. Look up play on ransomware.live. How many UK victims has it listed this year?
+3. Search 'play initial access' to find how they usually break in (ATT&CK tactic TA0001).
 4. Which of your clients share this sector or region? Write a two-line BLUF heads-up for them.
 5. Grade your sources with the Admiralty Code, for example C3 for a leak-site claim.
 
