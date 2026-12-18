@@ -1,73 +1,37 @@
-# Threat Intel Field Brief: Thursday 17 December 2026
+# Threat Intel Field Brief: Friday 18 December 2026
 
-_TLP:CLEAR · generated 11:45 UK time · last 36 hours_
+_TLP:CLEAR · generated 11:26 UK time · last 36 hours_
 
 ## Your morning in 30 seconds
 
-- Read first: slatergordon.co.uk listed by 2027 Dataleaks ransomware (priority 70).
-- 25 vulnerabilities added to CISA KEV this week. Check clients run none of them.
-- 9 UK organisations named on ransomware leak sites (sectors: Healthcare, Not Found, Professional Services, Retail & E-Commerce).
-- 5 stories with strong UK relevance.
+- Read first: Cisco inferno: 10.0-rated firewall flaw already under attack (priority 70).
+- 27 vulnerabilities added to CISA KEV this week. Check clients run none of them.
+- 3 UK organisations named on ransomware leak sites (sectors: Not Found, Professional Services).
+- 2 stories with strong UK relevance.
 - 1 botnet C2 servers tracked on UK networks. Block and hunt for them.
 
 ## Top 8 for your UK clients
 
-### 1. [slatergordon.co.uk listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/c2xhdGVyZ29yZG9uLmNvLnVrQDIwMjcgRGF0YWxlYWtz)
-**Priority 70** · ransomware.live · UK relevant · _Ransomware, Health / NHS, Finance_
+### 1. [Cisco inferno: 10.0-rated firewall flaw already under attack](https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544)
+**Priority 70** · The Register Security · KEV · EPSS 9% · _Exploited vuln_
 
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+**Do this:** On CISA KEV: patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
 
-**Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 2. [vwv.co.uk listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/dnd2LmNvLnVrQDIwMjcgRGF0YWxlYWtz)
-**Priority 70** · ransomware.live · UK relevant · _Ransomware, Finance, Education_
-
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
-
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
-
-**Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
-
-### 3. [thepropertycrew.co.uk listed by Memory Hole ransomware](https://www.ransomware.live/id/dGhlcHJvcGVydHljcmV3LmNvLnVrQE1lbW9yeSBIb2xl)
-**Priority 70** · ransomware.live · UK relevant · _Ransomware, Retail & E-Commerce_
-
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
-
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
-
-**Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
-
-### 4. [manniksmithgroup.com listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/bWFubmlrc21pdGhncm91cC5jb21AMjAyNyBEYXRhbGVha3M=)
-**Priority 66** · ransomware.live · UK relevant · _Ransomware, Health / NHS, Public sector_
-
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
-
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
-
-**Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
-
-### 5. [pageexecutive.com listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/cGFnZWV4ZWN1dGl2ZS5jb21AMjAyNyBEYXRhbGVha3M=)
+### 2. [SLM Facilities listed by play ransomware](https://www.ransomware.live/id/U0xNIEZhY2lsaXRpZXNAcGxheQ==)
 **Priority 66** · ransomware.live · UK relevant · _Ransomware, Professional Services_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
 **Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
 
-**Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
+**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 6. [geldards.com listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/Z2VsZGFyZHMuY29tQDIwMjcgRGF0YWxlYWtz)
-**Priority 66** · ransomware.live · UK relevant · _Ransomware, Finance, Public sector_
-
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
-
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
-
-**Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
-
-### 7. [hcrlaw.com listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/aGNybGF3LmNvbUAyMDI3IERhdGFsZWFrcw==)
-**Priority 66** · ransomware.live · UK relevant · _Ransomware, Finance, Legal_
+### 3. [lonsmith.com listed by lockbit5 ransomware](https://www.ransomware.live/id/bG9uc21pdGguY29tQGxvY2tiaXQ1)
+**Priority 66** · ransomware.live · UK relevant · _Ransomware, Not Found_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -75,14 +39,50 @@ _TLP:CLEAR · generated 11:45 UK time · last 36 hours_
 
 **Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
 
-### 8. [howardkennedy.com listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/aG93YXJka2VubmVkeS5jb21AMjAyNyBEYXRhbGVha3M=)
-**Priority 66** · ransomware.live · UK relevant · _Ransomware, Finance, Legal_
+### 4. [Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability](https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/)
+**Priority 63** · SecurityWeek · KEV · EPSS 75% · _Exploited vuln_
+
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+
+**Do this:** On CISA KEV: patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+
+### 5. [manniksmithgroup.com listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/bWFubmlrc21pdGhncm91cC5jb21AMjAyNyBEYXRhbGVha3M=)
+**Priority 61** · ransomware.live · UK relevant · _Ransomware, Health / NHS, Public sector_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
 **Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
 
 **Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
+
+### 6. [CVE-2025-29927: Vercel Next.js Improper Authorization Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2025-29927)
+**Priority 55** · CISA KEV · KEV · EPSS 99% · _Exploited vuln_
+
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+
+**Do this:** On CISA KEV (US federal patch deadline 2026-12-19): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+
+### 7. [CVE-2025-4123: Grafana Cross-Site Scripting and Open Redirect Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2025-4123)
+**Priority 55** · CISA KEV · KEV · EPSS 99% · _Exploited vuln_
+
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+
+**Do this:** On CISA KEV (US federal patch deadline 2026-12-30): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+
+### 8. [CVE-2022-0342: Zyxel Multiple Firewalls Improper Authentication Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2022-0342)
+**Priority 55** · CISA KEV · KEV · EPSS 100% · _Exploited vuln_
+
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+
+**Do this:** On CISA KEV (US federal patch deadline 2026-12-19): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
 ## Client request RFI-002: PHP2Shell: critical PHP flaws (CVE-2026-109618, CVE-2026-109619) (Client B)
 
@@ -102,42 +102,42 @@ _TLP:CLEAR · generated 11:45 UK time · last 36 hours_
 **Bottom line:** No Okta or Auth0 vulnerability is known to be exploited. The real risk to Okta customers is social engineering: phone-call phishing (vishing) that tricks staff or the help desk into handing over sign-ins and MFA.
 
 - On CISA KEV today: none
-- Matching stories today: 0
+- Matching stories today: 1
 - New CVEs not yet covered: none
 - Indicator feeds unavailable today
 
 ## Daily knowledge pack
 
-### Lesson 351: False positives and allowlists
+### Lesson 352: Matching threats to client assets
 
-A false positive is a harmless thing flagged as malicious. Feeds sometimes include shared infrastructure like Google DNS (8.8.8.8), Microsoft or Cloudflare IPs. Blocking these can take a client offline. Allowlists (MISP calls them warninglists) catch them before sharing.
+The most valuable enrichment is 'does this client have the thing?'. That needs an asset inventory: which vendors, products and versions each client runs, and which are internet facing. Vulnerabilities use CPE names (for example cpe:2.3:a:fortinet:fortios) to identify products.
 
-> **Think of it like this:** A smoke alarm that goes off every time you make toast. People soon take the battery out.
+> **Think of it like this:** A recall notice for a car is only useful if you know which car you drive.
 
-**UK angle:** Add UK-specific allowlists: gov.uk, nhs.uk, major UK banks, and the client's own IP ranges and suppliers.
+**UK angle:** Shodan and Censys searches with country:GB and a client's IP ranges show what they expose. Pair that with KEV each morning for a very high-value brief.
 
-**Enrichment tip:** Before sharing any IOC, check it against an allowlist of popular domains (for example the Tranco top list) and cloud provider ranges.
+**Enrichment tip:** Keep a simple per-client file: vendor, product, internet facing (yes/no). Match each morning's CVEs against it. That is personalised intel.
 
-**Try it today:** List five domains that should never be blocked for a UK client.
+**Try it today:** Write down the five most important internet-facing products for one client (VPN, firewall, email, remote access, website CMS).
 
-**Quiz:** What is a MISP warninglist for?  
-_Answer:_ Flagging indicators that are probably false positives, such as well-known legitimate services.
+**Quiz:** What does a CPE name identify?  
+_Answer:_ A specific vendor and product (and optionally version) so vulnerabilities can be matched to it.
 
-**Word of the day: RaaS** · Ransomware as a Service. Gangs rent their ransomware to 'affiliates' who carry out attacks for a cut.
+**Word of the day: SIC code** · Standard Industrial Classification. The UK code describing what business a company does.
 
 ### Review (spaced repetition)
 
-- **Indicators go stale: ageing and decay** (1d ago): Why should IP indicators expire faster than hashes? _Answer: IPs get reassigned to new, often innocent, owners, while a hash always identifies the same file._
-- **The Cyber Kill Chain** (3d ago): Which stage is a C2 (command and control) server? _Answer: Stage 6, Command and Control._
-- **Passive DNS and certificate transparency** (7d ago): What is 'pivoting' in threat intel? _Answer: Using one known indicator to discover related indicators, for example from a domain to its IP to other domains on that IP._
+- **False positives and allowlists** (1d ago): What is a MISP warninglist for? _Answer: Flagging indicators that are probably false positives, such as well-known legitimate services._
+- **STIX, TAXII and MISP** (3d ago): Which one is the format and which is the transport: STIX or TAXII? _Answer: STIX is the format. TAXII is the transport._
+- **IOC vs IOA vs TTP** (7d ago): Is 'a new admin account created at 3am followed by backup deletion' an IOC or an IOA? _Answer: An IOA. It is suspicious behaviour, not a static artefact._
 
-### Enrichment drill: slatergordon.co.uk listed by 2027 Dataleaks ransomware
+### Enrichment drill: Cisco inferno: 10.0-rated firewall flaw already under attack
 
-1. Search Companies House for 'slatergordon.co.uk'. Note its SIC code, size and registered region.
-2. Look up 2027 Dataleaks on ransomware.live. How many UK victims has it listed this year?
-3. Search '2027 Dataleaks initial access' to find how they usually break in (ATT&CK tactic TA0001).
-4. Which of your clients share this sector or region? Write a two-line BLUF heads-up for them.
-5. Grade your sources with the Admiralty Code, for example C3 for a leak-site claim.
+1. Open nvd.nist.gov/vuln/detail/CVE-2026-131524. Note the CVSS score and affected product.
+2. Check CVE-2026-131524 on the CISA KEV list and its EPSS score at first.org/epss. Severity vs likelihood vs reality?
+3. Find the vendor's own advisory. Is there a patch or only a workaround?
+4. Search Shodan or Censys for the product with country:GB. How exposed is the UK?
+5. Write a BLUF: which clients, what action, by when (Cyber Essentials allows 14 days, KEV says sooner).
 
 ---
-Sources healthy: 13/17 (failed: ICO enforcement (UK regulator), The Register Security, URLhaus, ThreatFox)
+Sources healthy: 14/17 (failed: ICO enforcement (UK regulator), URLhaus, ThreatFox)
