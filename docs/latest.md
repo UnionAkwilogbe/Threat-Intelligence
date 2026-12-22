@@ -1,37 +1,19 @@
-# Threat Intel Field Brief: Monday 21 December 2026
+# Threat Intel Field Brief: Tuesday 22 December 2026
 
-_TLP:CLEAR · generated 13:11 UK time · last 72 hours_
+_TLP:CLEAR · generated 12:48 UK time · last 36 hours_
 
 ## Your morning in 30 seconds
 
-- Read first: British tax agency was hacked and never told 8.5 million people their data was stolen (priority 83).
-- 37 vulnerabilities added to CISA KEV this week. Check clients run none of them.
-- 2 UK organisations named on ransomware leak sites (sectors: Financial Services, Professional Services).
-- 2 stories with strong UK relevance.
+- Read first: Hallmark Luxury Care Homes listed by spacebears ransomware (priority 75).
+- 35 vulnerabilities added to CISA KEV this week. Check clients run none of them.
+- 3 UK organisations named on ransomware leak sites (sectors: Healthcare, Professional Services).
+- 3 stories with strong UK relevance.
 - 1 botnet C2 servers tracked on UK networks. Block and hunt for them.
 
 ## Top 8 for your UK clients
 
-### 1. [British tax agency was hacked and never told 8.5 million people their data was stolen](https://therecord.media/british-tax-agency-hacked-and-never-told-victims)
-**Priority 83** · The Record · KEV · EPSS 100% · UK relevant · _Exploited vuln, Public sector_
-
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
-
-**Do this:** On CISA KEV: patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
-
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
-
-### 2. [Savills PLC listed by metaencryptor ransomware](https://www.ransomware.live/id/U2F2aWxscyBQTENAbWV0YWVuY3J5cHRvcg==)
-**Priority 56** · ransomware.live · UK relevant · _Ransomware, Finance, Professional Services_
-
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
-
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
-
-**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
-
-### 3. [knightsplc.com listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/a25pZ2h0c3BsYy5jb21AMjAyNyBEYXRhbGVha3M=)
-**Priority 56** · ransomware.live · UK relevant · _Ransomware, Legal, Financial Services_
+### 1. [Hallmark Luxury Care Homes listed by spacebears ransomware](https://www.ransomware.live/id/SGFsbG1hcmsgTHV4dXJ5IENhcmUgSG9tZXNAc3BhY2ViZWFycw==)
+**Priority 75** · ransomware.live · UK relevant · _Ransomware, Healthcare_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -39,7 +21,34 @@ _TLP:CLEAR · generated 13:11 UK time · last 72 hours_
 
 **Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
 
-### 4. [CVE-2025-29927: Vercel Next.js Improper Authorization Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2025-29927)
+### 2. [Athena Care Homes (UK) Limited listed by spacebears ransomware](https://www.ransomware.live/id/QXRoZW5hIENhcmUgSG9tZXMgKFVLKSBMaW1pdGVkQHNwYWNlYmVhcnM=)
+**Priority 75** · ransomware.live · UK relevant · _Ransomware, Healthcare_
+
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+
+**Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
+
+### 3. [thebartonpartnership.com listed by 2027 Dataleaks ransomware](https://www.ransomware.live/id/dGhlYmFydG9ucGFydG5lcnNoaXAuY29tQDIwMjcgRGF0YWxlYWtz)
+**Priority 66** · ransomware.live · UK relevant · _Ransomware, Professional Services_
+
+**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+
+**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+
+**Enrich next:** Domain → WHOIS / Nominet for .uk, passive DNS, certificate transparency (crt.sh)
+
+### 4. [ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw](https://www.infosecurity-magazine.com/news/ico-reprimands-hmrc-sixyearold/)
+**Priority 60** · Infosecurity Magazine · UK relevant · _Data breach, Zero-day, Public sector_
+
+**In plain English:** Private data got out. Stolen data is later reused for scams and account takeover.
+
+**Do this:** Check if client staff email domains appear in the leak (Have I Been Pwned domain search). Note the UK GDPR angle: serious breaches must be reported to the ICO within 72 hours.
+
+**Enrich next:** Sector (Public sector) → tag every client in that sector and send them a short heads-up
+
+### 5. [CVE-2025-29927: Vercel Next.js Improper Authorization Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2025-29927)
 **Priority 55** · CISA KEV · KEV · EPSS 100% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
@@ -48,7 +57,7 @@ _TLP:CLEAR · generated 13:11 UK time · last 72 hours_
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 5. [CVE-2025-4123: Grafana Cross-Site Scripting and Open Redirect Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2025-4123)
+### 6. [CVE-2025-4123: Grafana Cross-Site Scripting and Open Redirect Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2025-4123)
 **Priority 55** · CISA KEV · KEV · EPSS 99% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
@@ -57,21 +66,12 @@ _TLP:CLEAR · generated 13:11 UK time · last 72 hours_
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 6. [CVE-2022-0342: Zyxel Multiple Firewalls Improper Authentication Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2022-0342)
+### 7. [CVE-2022-0342: Zyxel Multiple Firewalls Improper Authentication Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2022-0342)
 **Priority 55** · CISA KEV · KEV · EPSS 100% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
 **Do this:** On CISA KEV (US federal patch deadline 2026-12-19): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
-
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
-
-### 7. [CVE-2026-123903: Broadcom VMware vCenter Server Improper Authentication Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-123903)
-**Priority 52** · CISA KEV · KEV · EPSS 86% · _Exploited vuln_
-
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
-
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-18): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
@@ -108,36 +108,36 @@ _TLP:CLEAR · generated 13:11 UK time · last 72 hours_
 
 ## Daily knowledge pack
 
-### Lesson 355: Where UK victims report things
+### Lesson 356: Infostealers and stolen sessions
 
-Suspicious emails: forward to report@phishing.gov.uk. Scam texts: forward to 7726. Fraud and cybercrime in England, Wales and Northern Ireland: the national fraud and cyber crime reporting service (Action Fraud, which is being replaced by a new Report Fraud service, so check which is live). Scotland: Police Scotland on 101. Significant incidents: the NCSC incident reporting service.
+Infostealers (for example Lumma, RedLine, Vidar) are malware that grab saved passwords, browser cookies and session tokens. Stolen sessions let attackers skip MFA. Logs get sold on criminal markets and often lead to ransomware or data theft weeks later.
 
-> **Think of it like this:** Knowing whether to call 999, 111 or your GP.
+> **Think of it like this:** Stealing someone's house key is bad. Stealing the key and the alarm code together is how people get in without a sound.
 
-**UK angle:** Clients value an analyst who tells them exactly where to report. Put the right channel in every relevant brief item.
+**UK angle:** Many major breaches start with a stolen login. Checking whether client domains appear in stealer logs is high-value enrichment.
 
-**Enrichment tip:** Add a 'report to' field to phishing and fraud items with the correct UK channel for the client's nation.
+**Enrichment tip:** Watch for client email domains and SaaS login URLs in breach and stealer-log services, and treat a hit as an incident: reset passwords and revoke sessions.
 
-**Try it today:** Save these channels in your notes so you can paste them into client updates.
+**Try it today:** Find one infostealer family in today's ThreatFox stats and read what it steals.
 
-**Quiz:** Where do UK users forward suspicious emails?  
-_Answer:_ report@phishing.gov.uk.
+**Quiz:** Why can a stolen session cookie bypass MFA?  
+_Answer:_ It proves a login that already passed MFA, so the attacker does not have to log in again.
 
-**Word of the day: TAXII** · The protocol used to send and receive STIX data over the internet.
+**Word of the day: TLP** · Traffic Light Protocol. Labels (CLEAR, GREEN, AMBER, AMBER+STRICT, RED) that set who may see shared info.
 
 ### Review (spaced repetition)
 
-- **UK GDPR, the ICO and the 72-hour rule** (1d ago): How long does a UK organisation have to report a qualifying personal data breach to the ICO? _Answer: 72 hours from becoming aware of it._
-- **Matching threats to client assets** (3d ago): What does a CPE name identify? _Answer: A specific vendor and product (and optionally version) so vulnerabilities can be matched to it._
-- **The Cyber Kill Chain** (7d ago): Which stage is a C2 (command and control) server? _Answer: Stage 6, Command and Control._
+- **Where UK victims report things** (1d ago): Where do UK users forward suspicious emails? _Answer: report@phishing.gov.uk._
+- **Cyber Essentials** (3d ago): Name the five Cyber Essentials controls. _Answer: Firewalls, secure configuration, user access control, malware protection, security update management._
+- **STIX, TAXII and MISP** (7d ago): Which one is the format and which is the transport: STIX or TAXII? _Answer: STIX is the format. TAXII is the transport._
 
-### Enrichment drill: British tax agency was hacked and never told 8.5 million people their data was stolen
+### Enrichment drill: Hallmark Luxury Care Homes listed by spacebears ransomware
 
-1. Open nvd.nist.gov/vuln/detail/CVE-2017-10271. Note the CVSS score and affected product.
-2. Check CVE-2017-10271 on the CISA KEV list and its EPSS score at first.org/epss. Severity vs likelihood vs reality?
-3. Find the vendor's own advisory. Is there a patch or only a workaround?
-4. Search Shodan or Censys for the product with country:GB. How exposed is the UK?
-5. Write a BLUF: which clients, what action, by when (Cyber Essentials allows 14 days, KEV says sooner).
+1. Search Companies House for 'Hallmark Luxury Care Homes'. Note its SIC code, size and registered region.
+2. Look up spacebears on ransomware.live. How many UK victims has it listed this year?
+3. Search 'spacebears initial access' to find how they usually break in (ATT&CK tactic TA0001).
+4. Which of your clients share this sector or region? Write a two-line BLUF heads-up for them.
+5. Grade your sources with the Admiralty Code, for example C3 for a leak-site claim.
 
 ---
 Sources healthy: 14/17 (failed: ICO enforcement (UK regulator), URLhaus, ThreatFox)
