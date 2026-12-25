@@ -1,19 +1,19 @@
-# Threat Intel Field Brief: Thursday 24 December 2026
+# Threat Intel Field Brief: Friday 25 December 2026
 
-_TLP:CLEAR · generated 12:35 UK time · last 36 hours_
+_TLP:CLEAR · generated 12:21 UK time · last 36 hours_
 
 ## Your morning in 30 seconds
 
-- Read first: Detego Global listed by metaencryptor ransomware (priority 66).
-- 16 vulnerabilities added to CISA KEV this week. Check clients run none of them.
-- 2 UK organisations named on ransomware leak sites (sectors: Government & Defense, Not Found).
+- Read first: GKSS Limited listed by interlock ransomware (priority 66).
+- 6 vulnerabilities added to CISA KEV this week. Check clients run none of them.
+- 1 UK organisations named on ransomware leak sites (sectors: Manufacturing).
 - 1 stories with strong UK relevance.
 - 1 botnet C2 servers tracked on UK networks. Block and hunt for them.
 
 ## Top 8 for your UK clients
 
-### 1. [Detego Global listed by metaencryptor ransomware](https://www.ransomware.live/id/RGV0ZWdvIEdsb2JhbEBtZXRhZW5jcnlwdG9y)
-**Priority 66** · ransomware.live · UK relevant · _Ransomware, Finance, Government & Defense_
+### 1. [GKSS Limited listed by interlock ransomware](https://www.ransomware.live/id/R0tTUyBMaW1pdGVkQGludGVybG9jaw==)
+**Priority 66** · ransomware.live · UK relevant · _Ransomware, Manufacturing_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -21,17 +21,17 @@ _TLP:CLEAR · generated 12:35 UK time · last 36 hours_
 
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
-### 2. [Green Newton Jamison listed by play ransomware](https://www.ransomware.live/id/R3JlZW4gTmV3dG9uIEphbWlzb25AcGxheQ==)
-**Priority 66** · ransomware.live · UK relevant · _Ransomware, Not Found_
+### 2. [CVE-2026-125615: Six Apart Movable Type OS Command Injection Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-125615)
+**Priority 50** · CISA KEV · KEV · EPSS 75% · _Exploited vuln_
 
-**In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
-**Do this:** Check whether any client shares the victim's sector, suppliers or software. Confirm clients have offline or immutable backups and have tested a restore.
+**Do this:** On CISA KEV (US federal patch deadline 2026-12-26): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
 
-**Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
 ### 3. [Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
-**Priority 53** · The Hacker News · KEV · EPSS 1% · _Zero-day, Exploited vuln_
+**Priority 43** · The Hacker News · KEV · EPSS 1% · _Zero-day, Exploited vuln_
 
 **In plain English:** A bug attackers found before the vendor could fix it, so there may be no patch yet.
 
@@ -39,34 +39,7 @@ _TLP:CLEAR · generated 12:35 UK time · last 36 hours_
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 4. [CVE-2026-125615: Six Apart Movable Type OS Command Injection Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-125615)
-**Priority 45** · CISA KEV · KEV · EPSS 26% · _Exploited vuln_
-
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
-
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-26): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
-
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
-
-### 5. [CVE-2026-156442: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-156442)
-**Priority 40** · CISA KEV · KEV · EPSS 0% · _Exploited vuln_
-
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
-
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-26): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
-
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
-
-### 6. [CVE-2026-144980: Six Apart Movable Type Observable Discrepancy Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-144980)
-**Priority 40** · CISA KEV · KEV · EPSS 1% · _Exploited vuln_
-
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
-
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-26): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
-
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
-
-### 7. [CVE-2026-138442: ServiceNow AI Platform Unsafe Reflection Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-138442)
+### 4. [CVE-2026-138442: ServiceNow AI Platform Unsafe Reflection Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-138442)
 **Priority 36** · CISA KEV · KEV · EPSS 3% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
@@ -75,14 +48,41 @@ _TLP:CLEAR · generated 12:35 UK time · last 36 hours_
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 8. [CVE-2026-152079: Acronis Backup OS Command Injection Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-152079)
-**Priority 36** · CISA KEV · KEV · EPSS 3% · _Exploited vuln_
+### 5. [CVE-2026-156442: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-156442)
+**Priority 35** · CISA KEV · KEV · EPSS 1% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
-**Do this:** On CISA KEV (US federal patch deadline 2027-01-01): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+**Do this:** On CISA KEV (US federal patch deadline 2026-12-26): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+
+### 6. [CVE-2026-144980: Six Apart Movable Type Observable Discrepancy Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-144980)
+**Priority 35** · CISA KEV · KEV · EPSS 1% · _Exploited vuln_
+
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+
+**Do this:** On CISA KEV (US federal patch deadline 2026-12-26): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+
+### 7. [CVE-2026-145459: Apple iOS and iPadOS SQL Injection Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-145459)
+**Priority 35** · CISA KEV · KEV · EPSS 1% · _Exploited vuln_
+
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+
+**Do this:** On CISA KEV (US federal patch deadline 2026-12-25): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+
+### 8. [Apply mitigations now for this unpatched Windows SMB bug](https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418)
+**Priority 32** · The Register Security · _Zero-day, Exploited vuln_
+
+**In plain English:** A bug attackers found before the vendor could fix it, so there may be no patch yet.
+
+**Do this:** Find out which clients run the product (asset inventory or Shodan/Censys search). Apply the vendor's workaround or mitigation until a patch ships.
+
+**Enrich next:** Add a TLP label and an Admiralty rating (source reliability + credibility) before sharing
 
 ## Client request RFI-002: PHP2Shell: critical PHP flaws (CVE-2026-109618, CVE-2026-109619) (Client B)
 
@@ -108,34 +108,34 @@ _TLP:CLEAR · generated 12:35 UK time · last 36 hours_
 
 ## Daily knowledge pack
 
-### Lesson 358: Typosquatting and brand monitoring
+### Lesson 359: Writing for clients: BLUF
 
-Typosquatting means registering lookalike domains: cl1ent.co.uk, client-login.com, client.co instead of client.co.uk. Tools like dnstwist generate the possible variants and check which ones are registered.
+BLUF means Bottom Line Up Front. Start with the conclusion and the action, then give the detail. Busy readers stop after the first two lines, so those lines must carry the message.
 
-> **Think of it like this:** A fake shop on the high street with a logo almost identical to the real one.
+> **Think of it like this:** A news headline and first paragraph tell you the whole story. The rest is for people who want more.
 
-**UK angle:** UK clients are often impersonated across .uk, .co.uk, .com and .org.uk. Monitoring all of these is cheap and catches phishing early.
+**UK angle:** UK client boards and service desks both want: what happened, does it affect us, what do we do, by when.
 
-**Enrichment tip:** For each lookalike: add creation date, whether it has MX records (can send or receive email), whether it has a live website, and certificate data from crt.sh.
+**Enrichment tip:** Your enrichment should end in a BLUF line: 'Action: patch FortiOS on the two internet-facing firewalls today. KEV-listed, EPSS 94%.'
 
-**Try it today:** Run dnstwist (pip install dnstwist) against a UK brand domain and count the registered lookalikes.
+**Try it today:** Write a two-line BLUF for today's number one story.
 
-**Quiz:** Why does an MX record on a lookalike domain matter?  
-_Answer:_ It means the domain can handle email, so it can be used for phishing or invoice fraud.
+**Quiz:** What does BLUF stand for?  
+_Answer:_ Bottom Line Up Front.
 
-**Word of the day: Typosquatting** · Registering lookalike domains to trick people, for example paypa1.com.
+**Word of the day: Zero-day** · A vulnerability attackers use before the vendor has released a fix.
 
 ### Review (spaced repetition)
 
-- **Help desk social engineering** (1d ago): What does the attacker usually ask the help desk for? _Answer: A password reset or to register a new MFA device._
-- **Where UK victims report things** (3d ago): Where do UK users forward suspicious emails? _Answer: report@phishing.gov.uk._
-- **False positives and allowlists** (7d ago): What is a MISP warninglist for? _Answer: Flagging indicators that are probably false positives, such as well-known legitimate services._
+- **Typosquatting and brand monitoring** (1d ago): Why does an MX record on a lookalike domain matter? _Answer: It means the domain can handle email, so it can be used for phishing or invoice fraud._
+- **Infostealers and stolen sessions** (3d ago): Why can a stolen session cookie bypass MFA? _Answer: It proves a login that already passed MFA, so the attacker does not have to log in again._
+- **Matching threats to client assets** (7d ago): What does a CPE name identify? _Answer: A specific vendor and product (and optionally version) so vulnerabilities can be matched to it._
 
-### Enrichment drill: Detego Global listed by metaencryptor ransomware
+### Enrichment drill: GKSS Limited listed by interlock ransomware
 
-1. Search Companies House for 'Detego Global'. Note its SIC code, size and registered region.
-2. Look up metaencryptor on ransomware.live. How many UK victims has it listed this year?
-3. Search 'metaencryptor initial access' to find how they usually break in (ATT&CK tactic TA0001).
+1. Search Companies House for 'GKSS Limited'. Note its SIC code, size and registered region.
+2. Look up interlock on ransomware.live. How many UK victims has it listed this year?
+3. Search 'interlock initial access' to find how they usually break in (ATT&CK tactic TA0001).
 4. Which of your clients share this sector or region? Write a two-line BLUF heads-up for them.
 5. Grade your sources with the Admiralty Code, for example C3 for a leak-site claim.
 
