@@ -1,19 +1,19 @@
-# Threat Intel Field Brief: Monday 28 December 2026
+# Threat Intel Field Brief: Tuesday 29 December 2026
 
-_TLP:CLEAR · generated 14:31 UK time · last 72 hours_
+_TLP:CLEAR · generated 10:40 UK time · last 130 hours_
 
 ## Your morning in 30 seconds
 
-- Read first: Circle Health Group listed by Wasp ransomware (priority 70).
-- 6 vulnerabilities added to CISA KEV this week. Check clients run none of them.
+- Read first: Circle Health Group listed by Wasp ransomware (priority 65).
+- 7 vulnerabilities added to CISA KEV this week. Check clients run none of them.
 - 3 UK organisations named on ransomware leak sites (sectors: Financial Services, Healthcare, Hospitality).
-- 1 stories with strong UK relevance.
+- 2 stories with strong UK relevance.
 - 1 botnet C2 servers tracked on UK networks. Block and hunt for them.
 
 ## Top 8 for your UK clients
 
 ### 1. [Circle Health Group listed by Wasp ransomware](https://www.ransomware.live/id/Q2lyY2xlIEhlYWx0aCBHcm91cEBXYXNw)
-**Priority 70** · ransomware.live · UK relevant · _Ransomware, Health / NHS, Healthcare_
+**Priority 65** · ransomware.live · UK relevant · _Ransomware, Health / NHS, Healthcare_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -22,7 +22,7 @@ _TLP:CLEAR · generated 14:31 UK time · last 72 hours_
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
 ### 2. [Bedford Swan Hotel and Thermal Spa listed by rhysida ransomware](https://www.ransomware.live/id/QmVkZm9yZCBTd2FuIEhvdGVsIGFuZCBUaGVybWFsIFNwYUByaHlzaWRh)
-**Priority 70** · ransomware.live · UK relevant · _Ransomware, Hospitality_
+**Priority 65** · ransomware.live · UK relevant · _Ransomware, Hospitality_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -31,7 +31,7 @@ _TLP:CLEAR · generated 14:31 UK time · last 72 hours_
 **Enrich next:** Victim → Companies House (sector SIC code, size, directors) → which clients share suppliers or sector
 
 ### 3. [The Standard Club listed by qilin ransomware](https://www.ransomware.live/id/VGhlIFN0YW5kYXJkIENsdWJAcWlsaW4=)
-**Priority 61** · ransomware.live · UK relevant · _Ransomware, Financial Services_
+**Priority 56** · ransomware.live · UK relevant · _Ransomware, Financial Services_
 
 **In plain English:** Criminals lock (encrypt) or steal a company's files, then demand money.
 
@@ -48,39 +48,39 @@ _TLP:CLEAR · generated 14:31 UK time · last 72 hours_
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 5. [CVE-2026-138442: ServiceNow AI Platform Unsafe Reflection Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-138442)
-**Priority 36** · CISA KEV · KEV · EPSS 3% · _Exploited vuln_
+### 5. [CVE-2026-152654: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-152654)
+**Priority 40** · CISA KEV · KEV · EPSS 2% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-25): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+**Do this:** On CISA KEV (US federal patch deadline 2026-12-31): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 6. [CVE-2026-156442: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-156442)
-**Priority 35** · CISA KEV · KEV · EPSS 1% · _Exploited vuln_
+### 6. [CVE-2026-139968: Six Apart Movable Type Code Injection Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-139968)
+**Priority 40** · CISA KEV · KEV · EPSS 2% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-26): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+**Do this:** On CISA KEV (US federal patch deadline 2026-12-31): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 7. [CVE-2026-156441: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-156441)
-**Priority 35** · CISA KEV · KEV · EPSS 2% · _Exploited vuln_
+### 7. [CVE-2026-155261: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-155261)
+**Priority 40** · CISA KEV · KEV · EPSS 1% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-26): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+**Do this:** On CISA KEV (US federal patch deadline 2026-12-31): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 8. [CVE-2026-144980: Six Apart Movable Type Observable Discrepancy Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-144980)
-**Priority 35** · CISA KEV · KEV · EPSS 1% · _Exploited vuln_
+### 8. [Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
+**Priority 39** · The Hacker News · KEV · EPSS 3% · _Zero-day, Exploited vuln_
 
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+**In plain English:** A bug attackers found before the vendor could fix it, so there may be no patch yet.
 
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-26): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+**Do this:** On CISA KEV: patch or mitigate for UK clients now, do not wait. Find out which clients run the product (asset inventory or Shodan/Censys search).
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
@@ -108,28 +108,28 @@ _TLP:CLEAR · generated 14:31 UK time · last 72 hours_
 
 ## Daily knowledge pack
 
-### Lesson 362: Building a UK relevance score
+### Lesson 363: Critical national infrastructure and NIS
 
-A relevance score combines simple signals into one number so you know what to read first. This dashboard adds points for UK keywords, UK sources, KEV status, EPSS, severity, threat type, freshness and corroboration. Every point is explained in the 'why' line.
+CNI covers services the UK depends on: energy, water, transport, health, telecoms, finance, government and more. The NIS Regulations 2018 set security duties for operators of essential services and some digital providers, and many are assessed against the NCSC Cyber Assessment Framework (CAF). The Cyber Security and Resilience Bill is set to widen these rules, so check its current status.
 
-> **Think of it like this:** A credit score for news stories: many small signals turned into one number you can sort by.
+> **Think of it like this:** The load-bearing walls of the country. Everything else leans on them.
 
-**UK angle:** Tune the weights to your clients: a legal-sector client should boost 'law firm' and 'solicitor'; a council client should boost 'council' and 'public sector'.
+**UK angle:** If a client is a CNI operator or supplies one, nation-state and OT (operational technology) stories get a much higher priority.
 
-**Enrichment tip:** Keep scoring explainable. If a client asks 'why is this top?', you should be able to point to each factor.
+**Enrichment tip:** Tag clients with 'CNI' and 'NIS regulated' flags. Boost Nation-state / APT and OT stories for those clients.
 
-**Try it today:** Open ti/enrich.py and find UK_TERMS. Add one keyword that matters to your clients.
+**Try it today:** Find the CAF on the NCSC website and read the four objectives (A to D).
 
-**Quiz:** Why should a relevance score be explainable?  
-_Answer:_ So analysts and clients can trust it, challenge it and tune it.
+**Quiz:** What is the NCSC framework used to assess many NIS-regulated organisations?  
+_Answer:_ The Cyber Assessment Framework (CAF).
 
-**Word of the day: ASN** · Autonomous System Number. The ID of a network that owns a block of IP addresses, for example AS2856 (BT).
+**Word of the day: ATT&CK** · MITRE's free catalogue of attacker tactics and techniques, each with an ID such as T1566.
 
 ### Review (spaced repetition)
 
-- **Evaluating feeds** (1d ago): Name three criteria for evaluating a threat feed. _Answer: Any three of: relevance, timeliness, accuracy, completeness, uniqueness._
-- **Writing for clients: BLUF** (3d ago): What does BLUF stand for? _Answer: Bottom Line Up Front._
-- **Where UK victims report things** (7d ago): Where do UK users forward suspicious emails? _Answer: report@phishing.gov.uk._
+- **Building a UK relevance score** (1d ago): Why should a relevance score be explainable? _Answer: So analysts and clients can trust it, challenge it and tune it._
+- **Strategic, operational, tactical, technical** (3d ago): Which level of intel is a list of malicious IPs? _Answer: Technical._
+- **Infostealers and stolen sessions** (7d ago): Why can a stolen session cookie bypass MFA? _Answer: It proves a login that already passed MFA, so the attacker does not have to log in again._
 
 ### Enrichment drill: Circle Health Group listed by Wasp ransomware
 
