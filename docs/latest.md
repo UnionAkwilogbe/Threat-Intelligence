@@ -1,86 +1,86 @@
-# Threat Intel Field Brief: Tuesday 29 December 2026
+# Threat Intel Field Brief: Wednesday 30 December 2026
 
-_TLP:CLEAR · generated 13:41 UK time · last 36 hours_
+_TLP:CLEAR · generated 12:56 UK time · last 36 hours_
 
 ## Your morning in 30 seconds
 
-- Read first: CVE-2026-125615: Six Apart Movable Type OS Command Injection Vulnerability (priority 51).
+- Read first: CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach (priority 67).
 - 7 vulnerabilities added to CISA KEV this week. Check clients run none of them.
 - 1 botnet C2 servers tracked on UK networks. Block and hunt for them.
 
 ## Top 8 for your UK clients
 
-### 1. [CVE-2026-125615: Six Apart Movable Type OS Command Injection Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-125615)
-**Priority 51** · CISA KEV · KEV · EPSS 82% · _Exploited vuln_
+### 1. [CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)
+**Priority 67** · The Hacker News · KEV · EPSS 70% · _Data breach, Exploited vuln_
 
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+**In plain English:** Private data got out. Stolen data is later reused for scams and account takeover.
 
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-26): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
-
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
-
-### 2. [CVE-2026-152654: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-152654)
-**Priority 40** · CISA KEV · KEV · EPSS 2% · _Exploited vuln_
-
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
-
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-31): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+**Do this:** On CISA KEV: patch or mitigate for UK clients now, do not wait. Check if client staff email domains appear in the leak (Have I Been Pwned domain search).
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 3. [CVE-2026-139968: Six Apart Movable Type Code Injection Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-139968)
-**Priority 40** · CISA KEV · KEV · EPSS 2% · _Exploited vuln_
+### 2. [CVE-2026-161211: Validator Nu.Validator Improper Control of Generation of Code Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-161211)
+**Priority 41** · CISA KEV · KEV · EPSS 3% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-31): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+**Do this:** On CISA KEV (US federal patch deadline 2027-01-01): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 4. [CVE-2026-155261: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-155261)
+### 3. [CVE-2026-52728: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-52728)
 **Priority 40** · CISA KEV · KEV · EPSS 1% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
+**Do this:** On CISA KEV (US federal patch deadline 2027-01-01): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+
+### 4. [CVE-2026-149358: CAREL boss Supervisors Use of Weak Credentials Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-149358)
+**Priority 40** · CISA KEV · KEV · _Exploited vuln_
+
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+
+**Do this:** On CISA KEV (US federal patch deadline 2027-01-01): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
+
+### 5. [CVE-2026-139968: Six Apart Movable Type Code Injection Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-139968)
+**Priority 37** · CISA KEV · KEV · EPSS 9% · _Exploited vuln_
+
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
+
 **Do this:** On CISA KEV (US federal patch deadline 2026-12-31): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 5. [CVE-2026-156441: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-156441)
+### 6. [CVE-2026-152654: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-152654)
 **Priority 36** · CISA KEV · KEV · EPSS 3% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-26): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+**Do this:** On CISA KEV (US federal patch deadline 2026-12-31): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 6. [CVE-2026-156442: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-156442)
-**Priority 35** · CISA KEV · KEV · EPSS 2% · _Exploited vuln_
-
-**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
-
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-26): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
-
-**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
-
-### 7. [CVE-2026-144980: Six Apart Movable Type Observable Discrepancy Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-144980)
+### 7. [CVE-2026-155261: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-155261)
 **Priority 35** · CISA KEV · KEV · EPSS 1% · _Exploited vuln_
 
 **In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
-**Do this:** On CISA KEV (US federal patch deadline 2026-12-26): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
+**Do this:** On CISA KEV (US federal patch deadline 2026-12-31): patch or mitigate for UK clients now, do not wait. Treat as patch-now: check the CISA KEV due date and the EPSS score.
 
 **Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
-### 8. [Cisco targets secure AI infrastructure and agentic operations as GCC adoption accelerates](https://www.computerweekly.com/news/366656136/Cisco-targets-secure-AI-infrastructure-and-agentic-operations-as-GCC-adoption-accelerates)
-**Priority 27** · Computer Weekly Security
+### 8. [CVE-2026-161581: A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of the…](https://nvd.nist.gov/vuln/detail/CVE-2026-161581)
+**Priority 29** · NVD · _Exploited vuln_
 
-**In plain English:** General security news worth knowing.
+**In plain English:** Attackers are already using this weakness in real attacks, not just in theory.
 
-**Do this:** Skim it and note whether any client uses the vendor or product mentioned.
+**Do this:** Treat as patch-now: check the CISA KEV due date and the EPSS score. Search client external attack surface for the affected product and version.
 
-**Enrich next:** Add a TLP label and an Admiralty rating (source reliability + credibility) before sharing
+**Enrich next:** CVE → EPSS + KEV + vendor advisory → which client assets run it (Shodan/Censys query filtered to country:GB)
 
 ## Client request RFI-002: PHP2Shell: critical PHP flaws (CVE-2026-109618, CVE-2026-109619) (Client B)
 
@@ -106,33 +106,33 @@ _TLP:CLEAR · generated 13:41 UK time · last 36 hours_
 
 ## Daily knowledge pack
 
-### Lesson 363: Critical national infrastructure and NIS
+### Lesson 364: What is data enrichment?
 
-CNI covers services the UK depends on: energy, water, transport, health, telecoms, finance, government and more. The NIS Regulations 2018 set security duties for operators of essential services and some digital providers, and many are assessed against the NCSC Cyber Assessment Framework (CAF). The Cyber Security and Resilience Bill is set to widen these rules, so check its current status.
+Enrichment means taking a bare fact (an IP address, a domain, a CVE number) and adding context until someone can make a decision with it. A raw IP tells you nothing. An IP that belongs to a bulletproof hosting company, was seen yesterday running a known ransomware C2 server, and talked to your client's firewall at 3am tells you to act.
 
-> **Think of it like this:** The load-bearing walls of the country. Everything else leans on them.
+> **Think of it like this:** A raw indicator is a car number plate. Enrichment is running the plate: owner, insurance, where it was last seen, whether it is reported stolen.
 
-**UK angle:** If a client is a CNI operator or supplies one, nation-state and OT (operational technology) stories get a much higher priority.
+**UK angle:** UK clients mostly want three answers: does this affect us, how bad is it, and what do we do. Every enrichment step should move you closer to one of those answers.
 
-**Enrichment tip:** Tag clients with 'CNI' and 'NIS regulated' flags. Boost Nation-state / APT and OT stories for those clients.
+**Enrichment tip:** Use a fixed checklist per indicator type so every analyst adds the same fields: who owns it, where it is, how bad it is, when it was seen, who else reported it.
 
-**Try it today:** Find the CAF on the NCSC website and read the four objectives (A to D).
+**Try it today:** Pick one IP from today's brief. Write down five facts about it using RIPEstat (stat.ripe.net) and AbuseIPDB. That is enrichment.
 
-**Quiz:** What is the NCSC framework used to assess many NIS-regulated organisations?  
-_Answer:_ The Cyber Assessment Framework (CAF).
+**Quiz:** In one sentence, what is the goal of enrichment?  
+_Answer:_ To add enough context to a raw indicator that someone can make a decision with it.
 
-**Word of the day: ATT&CK** · MITRE's free catalogue of attacker tactics and techniques, each with an ID such as T1566.
+**Word of the day: BEC** · Business Email Compromise. Fraud where attackers use or fake a real business email account to redirect payments.
 
 ### Review (spaced repetition)
 
-- **Building a UK relevance score** (1d ago): Why should a relevance score be explainable? _Answer: So analysts and clients can trust it, challenge it and tune it._
-- **Strategic, operational, tactical, technical** (3d ago): Which level of intel is a list of malicious IPs? _Answer: Technical._
-- **Infostealers and stolen sessions** (7d ago): Why can a stolen session cookie bypass MFA? _Answer: It proves a login that already passed MFA, so the attacker does not have to log in again._
+- **Critical national infrastructure and NIS** (1d ago): What is the NCSC framework used to assess many NIS-regulated organisations? _Answer: The Cyber Assessment Framework (CAF)._
+- **Evaluating feeds** (3d ago): Name three criteria for evaluating a threat feed. _Answer: Any three of: relevance, timeliness, accuracy, completeness, uniqueness._
+- **Help desk social engineering** (7d ago): What does the attacker usually ask the help desk for? _Answer: A password reset or to register a new MFA device._
 
-### Enrichment drill: CVE-2026-125615: Six Apart Movable Type OS Command Injection Vulnerability
+### Enrichment drill: CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach
 
-1. Open nvd.nist.gov/vuln/detail/CVE-2026-125615. Note the CVSS score and affected product.
-2. Check CVE-2026-125615 on the CISA KEV list and its EPSS score at first.org/epss. Severity vs likelihood vs reality?
+1. Open nvd.nist.gov/vuln/detail/CVE-2020-15175. Note the CVSS score and affected product.
+2. Check CVE-2020-15175 on the CISA KEV list and its EPSS score at first.org/epss. Severity vs likelihood vs reality?
 3. Find the vendor's own advisory. Is there a patch or only a workaround?
 4. Search Shodan or Censys for the product with country:GB. How exposed is the UK?
 5. Write a BLUF: which clients, what action, by when (Cyber Essentials allows 14 days, KEV says sooner).
